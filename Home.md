@@ -63,7 +63,7 @@ R: A la fecha que se actualizó esta wiki y el add-on, la versión necesaria es 
 
 ### P: "¿El add-on necesita experimentales activos?"
 R: Si, todas las versiones del add-on requeriran experimentales activos en el mundo, puesto antes de poner el add-on. Dichos experimentales serian estos a fecha que se actualizo esta wiki y el add-on:
-### ![img_eng](https://raw.githubusercontent.com/HaJuegos/The-Last-15-Days/refs/heads/main/.github/exp_eng.png)
+### ![img_eng](https://raw.githubusercontent.com/HaJuegos/The-Last-15-Days/refs/heads/main/.github/exp_esp.png)
 
 ### P: "¿Este add-on funciona en Aternos?"
 R: No, debido a que usa módulos experimentales y scripts que no permiten su correcto funcionamiento.
