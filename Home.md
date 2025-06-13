@@ -48,6 +48,9 @@ A: Yep! There are a few basic commands for admins. (You need to be OP or have th
 ### Q: "Why do some people have custom ranks?"
 A: It’s a perk you can buy through [Ko-Fi](https://ko-fi.com/s/06625c8f00). Get yours too!
 
+### Q: "Do I have to give credit if I want to use this?"
+A: The add-on usually already has a watermark, but if you want, you can also mention the creators. Check out the [text file](https://github.com/HaJuegos/The-Last-15-Days/blob/main/Creditos%20Adicionales.txt).
+
 ***
 
 [ESP]
@@ -98,3 +101,6 @@ R: Si, algunos para manejar de forma básica algunos aspectos necesarios. Tales 
 
 ### P: "¿Por qué hay personas con rangos personalizados?"
 R: Es una oferta disponible para comprar por medio de [Ko-Fi](https://ko-fi.com/s/06625c8f00). ¡Obtén el tuyo también!
+
+### P: "¿Tengo que dar créditos si quiero usar esto?"
+R: Generalmente el add-on ya viene con una marca de agua, pero si gustas también podrías mencionar a los creadores. Revisa él [archivo .txt](https://github.com/HaJuegos/The-Last-15-Days/blob/main/Creditos%20Adicionales.txt)
