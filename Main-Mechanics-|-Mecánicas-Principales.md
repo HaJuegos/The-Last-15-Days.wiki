@@ -9,6 +9,23 @@
 > When a player dies, their inventory is stored in this entity before being banned. In the chat it will be shown in which position and dimension they stayed the other time.
 ### ![img2](https://raw.githubusercontent.com/HaJuegos/The-Last-15-Days/refs/heads/main/.github/wiki/mechanics/ghost.png)
 
+### Sleep Mechanic:
+> If a player goes to sleep, the night will pass faster, progressively.
+<p align="left">
+	<img src="https://raw.githubusercontent.com/HaJuegos/The-Last-15-Days/refs/heads/main/.github/wiki/mechanics/sleep_mechanic.gif" alt="gif1" width=900>
+</p>
+
+### Custom Ranks:
+
+### "Fast Totem":
+
+### Increased Diamond Generation:
+
+### Starter Kit:
+
+### No Librarian Villagers:
+
+### Java Achievements:
 
 ***
 
@@ -23,3 +40,21 @@ Esta mecánica llega a cambiar en el Día 9 con los "Maleficios del Abismo".
 ### Alma en Pena:
 > Cuando un jugador muera, su inventario queda guardado en esta entidad antes de ser baneado. En el chat saldrá en que posición y dimensión se quedaron la otra vez.
 ### ![img2](https://raw.githubusercontent.com/HaJuegos/The-Last-15-Days/refs/heads/main/.github/wiki/mechanics/ghost.png)
+
+### Mecanica de Dormir:
+> Si un jugador va a dormir, la noche pasara mas rapido, progresivamente.
+<p align="left">
+	<img src="https://raw.githubusercontent.com/HaJuegos/The-Last-15-Days/refs/heads/main/.github/wiki/mechanics/sleep_mechanic.gif" alt="gif1" width=900>
+</p>
+
+### Rangos personalizados:
+
+### "Totem Rapido":
+
+### Mayor Generación de Diamantes:
+
+### Kit Inicial:
+
+### No hay Aldeanos Libreros:
+
+### Logros de Java:
