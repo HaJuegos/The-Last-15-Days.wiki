@@ -1,7 +1,7 @@
 Página principal que explica los cambios añadidos por el add-on de forma individual.
 > Nota: Estos cambios se aplican de forma permanente para todos los días. Osea, los cambios del "Dia 0" estarán siempre en el "Dia 10" por ej.
 
-# Cambios del Dia 0
+# Cambios del Dia 0:
 * El Mundo está por defecto en modo Hardcore, si mueres, no podrás entrar nuevamente al mundo/servidor.
 > Nota: El mundo realmente no se vuelve Hardcore vanilla, es una adaptación personalizada.
 * Cuando un jugador muere, sucede un nuevo evento llamado: "Resquicio Infernal" que consiste en esto:
@@ -238,3 +238,184 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Las arañas y arañas de cueva al golpear, genera un cubo de telaraña.
 
 # Cambios del Dia 8:
+* Ahora el creeper fue reemplazado por sus siguientes variantes:
+	* Creeper Radio-Activo:
+		* Si explota, deja una nube de daño constante que te quitara 4 corazones por tick en un radio de 12 bloques.
+		* Los bloques rotos seran reemplazados por un "Charco de Acido":
+			* Si pasas por encima tendras Fatal Poison IV permanente.
+			
+	* Creeper Obsidiana:
+		* Si explota, genera un cubo de obsidiana que rompe todo a su paso.
+		
+	* Creeper Debuff:
+		* Al explotar, genera una nube negra de un radio de 12 bloques que te añade todos los efectos negativos del juego durante 10 segundos.
+		
+	* Creeper Mommy:
+		* En su version grande, tiene una explosion muy grande y al explotar, deja Bebes de un rango mas pequeño.
+		* Los pequeños tendran Velocidad V y Resistencia III.
+		
+	* Creeper Ninja:
+		* Este te puede detectar independientemente de la distancia y tendra invisibilidad, solo cuando estan cerca, seran visibles.
+		* Tienen Velocidad III.
+		* Estan Cargados.
+		
+* Los Aldeanos ya son hostiles.
+* Las manzanas encantadas ahora tienen 50% de probabilidad de darte Daño Instantaneo al ser consumido.
+* Las manzanas doradas ahora dan regeneracion III por 7 segundos, Resistencia I por 1 minuto, Absorción II por 2 minutos.
+* Los Golems de Hierro ahora tienen Fuerza IV y resistencia I.
+* Las Arañas de Cueva ahora tiene Fuerza III y Velocidad II. Tienen encima un Zombie Aldeano Bebe y tiene lo siguiente:
+	* Armadura de diamante con Proteccion IV.
+	* Si la araña o el zombie te atacan, te eliminaran todos los efectos.
+	
+* Las pociones de las brujas ahora son de nivel X.
+* Se añaden los siguientes items:
+	* Polvo de Allay:
+		* Se consigue de un Allay quemado.
+		* Se pueden comer y dan Levitacion I por 20 segundos.
+		* Se pueden cocinar para generar carbon natural.
+		
+	* Esencia de Allay:
+		* Se consigue por medio de la estanteria de pociones con un Polvo de Allay y una Pocion rara.
+		* Al consumirlo, te dara Resistencia V por 10 segundos, pero es mas lenta de consumir.
+		
+	* Soul Link:
+		* Este se craftea con 8 Polvos de Allay y un Totem.
+		* Al usarlo, te quitara media vida y permitira revivir un jugador muerto, con la condicion de que si el muere nuevamente, tu tambien lo haras y tambien pasara lo mismo si tu mueres.
+		* No se puede volver a usar este item nuevamente si ya fue usado previamente.
+		
+# Cambios del Dia 9:
+* Los Pandas tienen el mismo empuje de las Vacas.
+* Los Gatos generan Creepers por la noche cada 15 segundos, pero no de forma permanente, estos creepers pueden despawnear abruptamente.
+* Los Phantoms ahora tienen un Esqueleto de wither encima.
+* Las Abejas tendran un esqueleto o esqueleto errante encima.
+* Los Esqueletos del Wither ahora lanzaran Cabezas de Wither.
+* Los Esqueletos y Esqueletos Errantes ahora Lanzaran Bolas de Fuego.
+* Ahora los Zombies tienen Hachas de Diamante con Filo X y si te golpean, te desordenaran el inventario de forma aleatoria.
+* Los Piglins tienen un 1% de probabilidad de ser un Piglin Brute.
+* Los Vex en vez de morir, se convierten en Allays cuando vienen de un Evocador y se van a despawnear.
+* Los Esqueletos y Esqueletos Errantes tienen un 10% de probabilidad de Soltar un Arco con Poder XII.
+* Se añade una nueva mecanica, cuando un jugador muere, se ejecuta "Las Marcas del Abismo"
+	* Estos efectos duran 2 minutos, son acumulables y te afectaran igualmente si no estas.
+	* Las mecanicas son:
+		* Garras del Vacio: Al obtener este debuff, tus items estan encerrados en tu inventario y te quitaran items stackeables por la mitad.
+		* Erosion del Alma: Al obtener este debuff, tu saturacion cae mas rapido.
+		* Sombras Voraces: Al obtener este debuff, todos los mobs que te ataquen obtendran velocidad y fuerza.
+		* Engaño del Coloso: Al obtener este debuff, te haras mas lento y te inflas un poco.
+		* Insaciable Hambre: Al obtener este debuff, empezaras a tener hambre constante, empezaras a comer sin que te des cuenta.
+		* Ojos del Abismo: Al obtener este debuff, la primera vez, te eliminara una fila del inventario, pero tranquilo, este son dropeados.
+		* Furia Desquiciada: Al obtener este debuff, la primera vez, pondra tu vision en roja reduciendola poco a poco, haras mas daño, pero tus herramientas tendran probabilidades de romperse.
+		
+	* Estas mecanicas mencionadas tienen niveles acumulables tanto de duracion como de nivel, entre mas nivel tengas, mas aumentara la intencidad del debuff.
+	
+# Cambios del Dia 10:
+* Las Llamas ahora son hostiles y sus escupitajos hacen muchisimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estas cerca de ellas, explotaran.
+* Los Ravagers tienen Fuerza X, Impulso de Salto I y Resistencia III junto con todo lo anterior. Repelan los proyectiles y rompen todos los bloques a su paso.
+* Los Endermans ya no reciben daño de agua y lava o fuego. Tienen Fuerza V, Resistencia y Velocidad II. Ahora son mobs hostiles y no neutrales.
+* Los Piglins ahora tienen un 15% de probabilidad de ser un Bruto.
+* Los Piglins Brutos han cambiado y ahora pueden hacer lo siguiente:
+	* Pueden usar Perlas Viscosas.
+	* Puede regenerarse comiendo comidas.
+	* Tiene armadura completa de netherite.
+	* Puede atacar de dos formas a melee:
+		* Usando un mazo con Wind Burst I. (20% de probabilidad)
+		* Usando un Martillo de Piglin.
+		
+	* Puede atacarte a distancia con un arco, usando las flechas:
+		* lentitud
+		* Nauseas
+		* Veneno
+		* Wither
+		* Infestacion
+		* Daño Instantaneo II
+		
+	* Puede romper bloques si estas muy quieto o bajo tierra.
+	* Solo recibe daño de explosiones.
+	* Tiene 100 corazones de vida (200 de vida)
+	* Tiene una probabilidad de aparecer con un totem.
+	
+* Las manzanas de hierro cambiaron y ahora tienen estos efectos:
+	* Health Boost V durante 30 segundos.
+	* Vida Instantanea I durante 5 segundos.
+	* Resistencia III durante 30 segundos.
+	* Regeneracion III durante 5 segundos.
+	
+* Ya no se pueden craftear Manzanas de Hierro.
+* Aparece una nueva armadura:
+	* Armadura Cautelosa:
+		* Al tener el casco puesto, no te atacan los endermans.
+		* Al tener la pechera puesta, tendras resistencia II y mas resistencia al empuje, pero si no lo tienes tendras Debilidad II.
+		* Al tener los pantalones puestos, tendras Prisa Minera III, pero en caso contrario tendras Fatiga Minera I.
+		* Al tener las botas puestas, tendras Velocidad II, pero en caso contrario tendras Lentitud II.
+		* Si tienes puesto el Kit completo, tendras Health Boost III, pero si no, tendras Veneno Fatal I en el End.
+		* Es irrompíble.
+		* No se puede quemar.
+* Para obtener la Armadura Cautelosa debes matar los siguientes mobs son las siguientes probabilidades:
+	* Todos los mobs tienen un 50% de probabilidad, les afecta el looting.
+	* Llama.
+	* Endermans.
+	* Piglins Brutos.
+	* Ravagers.
+
+# Cambios del Dia 11:
+* El End ya esta abierto para todos.
+* En el End, aparecen naturalmente los siguientes mobs:
+	* Creepers (menos el de obsidiana)
+	* Zorros
+	* Gallinas
+	
+* Las Cabras ahora tienen Fuerza X y son hostiles ahora.
+* Al dormir, hay un 70% de probabilidad de generar 3 Phantoms en tu posicion.
+* Al usar una caña de pescar, hay un 50% de probabilidad de generar una cabra en tu posicion.
+* El Ender Dragon ha cambiado y ahora se convierte en "RoyerBot" con los siguientes cambios:
+	* Tiene 1500 corazones. (3000 de vida)
+	* Al golpear a RoyerBot, tambien extiende el daño a quien lo este golpeando.
+	* Las bolas del dragon tienen cambios y ahora haran lo siguiente:
+		* Normalmente las bolas al golpear algo:
+			* Nube de daño morada normal.
+			* Un ataque de nauseas.
+			* Genera Wardens
+			* Genera arañas con zombies encima.
+			* Genera trampas para Osos.
+		
+		* A la mitad de vida cambia a:
+			* Todo lo anterior.
+			* Ataque de Conduit.
+			* Genera una Lluvia de Totems.
+			* Genera una de items.
+			* Genera Piglins Brutes.
+			* Genera Iron Pollys.
+			
+	* Los siguientes ataques custom son:
+		* Ataque de Nauseas:
+			* Empieza un conteo a base de sonidos y con el efecto de nauseas de 10 segundos. Antes de terminar los 10 segundos, debes estar agachado, en caso contrario, recibiras muchisimo daño.
+		
+		* Ataque de Conduit:
+			* Mismo conteo y formato del ataque de nauseas. Antes de terminar, todos los mobs se haran teletransportacion aleatoria en el centro de la isla.
+			
+		* Los wardens generados por el dragon, no daran darkness, seran algo pequeños y seran mas rapidos, pero haran menos daño y tienen menos vida.
+		* Si un ender crystal es roto, generara una Llama en su posicion y cada cierto tiempo en la posicion donde exploto, generara mas llamas.
+		* En la lluvia de items puede generar lo siguiente:
+			* Manzanas doradas
+			* Manzanas encantadas
+			* Perlas Viscosas
+			* Manzanas de Hierro
+			
+		* Puede generar trampas de osos, que te paralizan si caes en una durante 5 segundos y te haran daño progresivamente.
+	
+# Cambios del Dia 12:
+* Todas las variantes de papas ya no son obtenibles.
+* La papa envenenada da Resistencia V por 5 segundos y se puede comer cuando sea.
+* Al comer una zanahoria dorada te dara daño Instantaneo.
+* Comer Carnes cocinadas te dara Pocion Fatal por 1 minuto.
+* Comer Pie de Calabaza te dara Nauseas por 5 minutos.
+* Las Remolachas ahora tienen muchisima saturacion.
+* Los Shulkers cada 5 minutos puede generar en su posicion phantoms, vexs y allays.
+* Las balas de los shulkers, al golpear algo, romperan los bloques en un cubo enorme.
+* Los Shulkers son mas rapidos al disparar.
+* Los Vex que esten en el End, si te golpean, te daran Lentitud X por 1 minuto.
+* Los Allays en el End tendran invisibilidad y pueden robarse los items tirados.
+* Los Shulkers tienen un 50% de probabilidad de dropear un shulker.
+* Ahora los Golems de Nieve spawnean en el End y tienen estos cambios:
+	* Son hostiles
+	* Si sus bolas de nieve te golpean, te teletransportan a su posicion y te hacen mucho daño
+	* Tienen Resistencia IV
