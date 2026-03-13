@@ -4,6 +4,19 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 # Cambios del Dia 0:
 * El Mundo está por defecto en modo Hardcore, si mueres, no podrás entrar nuevamente al mundo/servidor.
 > Nota: El mundo realmente no se vuelve Hardcore vanilla, es una adaptación personalizada.
+* Por defecto, estas reglas se aplican en el mundo siempre:
+	* Se quita el feeback de los comandos.
+	* Siempre habra ciclo de dia y noche, tambien con la lluvia.
+	* El crafteo se limitara solo a recetas desbloqueadas y las recetas se deben desbloquear.
+	* Siempre habra "mantener inventario" o "keepinventory", esto con fines tecnicos.
+	* No habra locatorbar o barra localizadora.
+	* Se quita el maximo de jugadores para dormir.
+	* No habra PVP.
+	* La velocidad de Ticks es de 2.
+	* No hay efecto del border.
+	* Se muestran coordenadas, dias de juego y tags de items siempre.
+	* El radio de spawn inicial es de 2 bloques.
+
 * Cuando un jugador muere, sucede un nuevo evento llamado: "Resquicio Infernal" que consiste en esto:
 	* Dara ceguera y nauseas durante 10 segundos a todos los jugadores
 	* Genera un rayo a cualquier jugador aleatorio.
