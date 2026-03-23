@@ -68,7 +68,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los efectos de estos mobs cambiaron:
 	* Si te ataca un Husk: Hambre IV durante por 30 segundos.
 	* Si te ataca un Stray: Lentitud IV durante por 30 segundos.
+	* Si te ataca un Parched: Debilidad IV durante por 30 segundos.
+	* Si te ataca un Bogged: Vneno IV durante por 30 segundos.
 	* Si te ataca un Slime: Oozing IV durante por 30 segundos.
+	* Si te ataca un Magma Cube: Te quema por 30 segundos.
 
 * Los Esqueletos del Wither aparecen en el Overworld, con equipamento de hierro y espada de diamante Filo V.
 * El daño de las ender pearl aumenta al usarlas.
