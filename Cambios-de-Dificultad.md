@@ -97,7 +97,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los Zorros ahora aparecen en las Islas Champiñon
 * En una Raid, los mobs Illager no les afecta las explosiones de los Bombarderos.
 * Ahora las Raids pueden tener Pillager Bombarderos.
-* Ahora los Pillagers Bombarderos pueden spawnean naturalmente en Patrullas Pillager.
+* Ahora los Pillagers Bombarderos pueden spawnean naturalmente en Patrullas Pillager
+* Ahora los Pillagers Bombarderos dropean Dinamita Apagada.
 * Las Brujas en una Raid pueden dar invisibilidad a los Illagers.
 * Se añaden los nuevos items como:
 	* Calavera de Piedra:
