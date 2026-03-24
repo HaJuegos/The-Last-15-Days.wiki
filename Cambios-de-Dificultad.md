@@ -41,6 +41,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Tiene 50 Corazones. (100 de vida)
 	* Puede lanzarte un item llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable.
 	* Tiene dos fases, una normal donde ataca a distancia y otra a la mitad de vida, donde se lanza hacia los jugadores para explotar.
+	* Actualmente, no spawnean en el mundo.
+	
+* Se añade un nuevo item:
+	* Dinamita:
+		* Este item solo es obtenible por medio de los Pillagers Bombarderos, pero no en este dia.
+		* Normalmente se obtiene su estado apagado, se tiene que encender con un mechero colocandolo en el suelo.
+		* Si lo rompes al encenderlo, obtienes el item lanzable
 
 # Cambios del Dia 1:
 * Los Peces Globos aparecen en todos lados donde haya agua.
@@ -76,7 +83,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los Esqueletos del Wither aparecen en el Overworld, con equipamento de hierro y espada de diamante Filo V.
 * El daño de las ender pearl aumenta al usarlas.
 * Los Zombies pueden convertirse en Husk cuando spawnean
-* Los Esqueletos pueden convertirse en Strays cuando spawnean
+* Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
 
 # Cambios del Dia 4:
 * Los Ravagers tienen Velocidad y Fuerza II.
@@ -84,12 +91,14 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los Evocadores cambiaron y pueden hacer esto:
 	* Pueden generar Esqueletos del Wither de la misma forma que con los Vexs.
 	* Tiene Resistencia II
-	* Si estas muy cerca, empieza a atacar a distancia con un Arco con Flechas de Daño Instantáneo II.
+	* Si estas muy cerca, empieza a atacar a distancia con un Arco con Flechas de Daño Instantáneo II mientras vuela por los aires.
 
 * Los Pillagers ahora tienen Carga Rapida II.
 * Los Zorros ahora aparecen en las Islas Champiñon
-* En una Raid, los mobs Illager no les afecta las explosiones.
-* Las Brujas en una Raid, pueden dar invisibilidad a los Illagers.
+* En una Raid, los mobs Illager no les afecta las explosiones de los Bombarderos.
+* Ahora las Raids pueden tener Pillager Bombarderos.
+* Ahora los Pillagers Bombarderos pueden spawnean naturalmente en Patrullas Pillager.
+* Las Brujas en una Raid pueden dar invisibilidad a los Illagers.
 * Se añaden los nuevos items como:
 	* Calavera de Piedra:
 		* Se craftea con 2 de Piedra Lisa, 3 de Piedra y 3 de Roca. (Cobblestone)
@@ -97,17 +106,12 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 		
 	* Calavera de Invocacion:
 		* Se craftea con 2 bloques de esmeralda, 3 esmeraldas, 2 ballestas y 1 bloque de diamante.
-		* Se usa con tu tecla de interaccion que te dara el efecto de Raid Omen durante 10 segundos, su nivel es aleatorio, y te quitara un corazon.
-		
-	* Dinamita:
-		* Este item solo es obtenible por medio de los Pillagers Bombarderos.
-		* Normalmente se obtiene su estado apagado, se tiene que encender con un mechero colocandolo en el suelo.
-		* Si lo rompes al encenderlo, obtienes el item lanzable
+		* Se usa con tu tecla de interaccion que te dara el efecto de Raid Omen durante 10 segundos y Trial Omen durante 15 minutos, sus niveles son aleatorios, y te quitara un corazon.
 
 # Cambios del Dia 5:
 * El Nether ya esta permitido para entrar.
 * No se puede obtener netherite temporalmente.
-* Los Phantoms ahora aparecen si no duermes maximo, 1 noche. Tienen Fuerza IV y atacan mas constantemente.
+* Los Phantoms ahora aparecen si no duermes maximo 1 noche. Tienen Fuerza IV y atacan mas constantemente.
 * Aparece un nuevo mob llamado: "Soul Ghast"
 	* Es lo mismo del Ghast.
 	* Este solo aparece en el Valle de Soul Sand.
