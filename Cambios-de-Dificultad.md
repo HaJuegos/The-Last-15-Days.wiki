@@ -118,6 +118,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Este solo aparece en el Valle de Soul Sand.
 	* Su explosion es alta, y recibes lentitud IV.
 	* Puede dropear un Alma de Fuego.
+	* Cuando la bola explote, cambiara los bloques cercanos a soul sand o bloques similares, generando tambien esqueletos, wither esqueletos o mas fuego.
 	
 * Ahora los Blaze se convierten en: "Lord Blaze":
 	* Son lo mismo que un Blaze.
@@ -125,7 +126,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Pueden generar 4 Blazes normales.
 	
 * Ahora aparece una nueva variante de Piglin: "Armorer Piglin":
-	* Este cada 20 segundos, activara un evento que hara que en un radio de 11 bloques los Piglins cercanos tengan equipamento aleatorio.
+	* Este cada 25 segundos, activara un evento que hara que en un radio de 20 bloques los Piglins cercanos tengan equipamento aleatorio. Cambiando su comportamiento.
 	* Tienen equipado un "Martillo de Piglin".
 	
 * Ahora los MagmaCubes pueden volar gracias a una helice que tienen integrada.
@@ -133,10 +134,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Portal la "Corona Infernal" que tiene las siguientes habilidades que se activaran cada 20 segundos:
 		* Espiritu Rojo: Regenera brevemente la vida del Wither.
 		* Espiritu Azul: Activa la habilidad de romper TODOS los bloques.
-		* Espiritu Amarillo: Agrega un efecto negativo aleatorio a los mobs cercanos. El nivel y duracion puede variar entre 1-5 minutos y I a III niveles.
-		* Espiritu Naranja: Revuelve el inventario de los jugadores cercanos.
+		* Espiritu Amarillo: Agrega un efecto negativo aleatorio a los mobs cercanos en un radio de 20 bloques. El nivel y duracion puede variar entre 1-5 minutos y I a III niveles.
+		* Espiritu Naranja: Revuelve el inventario de los jugadores cercanos en un radio de 15 bloques.
 		
-* Todos los Mobs del Nether aumentaron su daño significativamente.
+* Todos los mobs previamente mencionados ahora tienen x2 de vida.
 * Se añaden nuevos items:
 	* Corona Infernal:
 		* Se fabrica con 3 Gemas Infernales, 1 Alma de Fuego y una Corona Infernal Vacia.
@@ -144,18 +145,18 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 			* Fuerza II.
 			* Resistencia II. (solo en el nether)
 			* Resistencia al Fuego.
+			* No recibes daño de temperaturas.
 			
 		* No se puede quemar este item.
 		
 	* Corona Infernal Vacia:
 		* Se obtiene matando un King Wither, con un 60% de probabilidad. (Le afecta el looting)
-		* No se puede quemar este item.
 		
 	* Gema Infernal:
 		* Estos items no se pueden quemar.
 		* Son varios items individuales que son dropeados por varios mobs, les afecta el looting:
 			* Lord Blaze: 30% de probabilidad.
-			* Piglins: 30% de probabilidad.
+			* Armorer Piglins: 30% de probabilidad.
 			* Magma Cubes: 30% de probabilidad.
 			
 	* Alma de Fuego:
@@ -164,16 +165,15 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 		
 	* Martillo de Piglin:
 		* Hace 8 de daño base, y es conciderado una espada.
-		* No se gasta.
 		
 	* Slime Derretido:
-		* Se obtiene cocinando bolas de slimes.
+		* Se obtiene cocinando bolas de slimes en hornos o cualquier otra variante.
 		
 	* Perla Viscosa:
 		* Puede generar un Slime al teletransportarte.
 		* Es mas rapida que una Ender Pearl.
-		* Tiene un cooldown de 0.6 segundos.
-		* No recibes daño de telegransporte.
+		* Tiene un cooldown de 0.95 segundos.
+		* No recibes daño de teletransporte.
 		* Se obtiene crafteando 8 bolas de slime derretido y una ender pearl.
 		
 # Cambios del Dia 6:
