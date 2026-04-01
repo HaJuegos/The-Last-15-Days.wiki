@@ -137,6 +137,12 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 		* Espiritu Amarillo: Agrega un efecto negativo aleatorio a los mobs cercanos en un radio de 20 bloques. El nivel y duracion puede variar entre 1-5 minutos y I a III niveles.
 		* Espiritu Naranja: Revuelve el inventario de los jugadores cercanos en un radio de 15 bloques.
 		
+* Se añade a Socrates:
+	* Tiene una probabilidad de aparecer en la posicion de un Wandering Trader.
+	* Tiene varios intercambios para ofrecerte.
+	* Puede filosofar y eso.
+	* Se roba todo.
+	
 * Todos los mobs previamente mencionados ahora tienen x2 de vida.
 * Se añaden nuevos items:
 	* Corona Infernal:
