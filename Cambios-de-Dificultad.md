@@ -37,6 +37,12 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Ahora los Aldeanos son mobs Neutrales, eso quiere decir, que si los golpeas, se irán contra ti.
 * Los Aldeanos libreros fueron eliminados del mundo, incluyendo su variante Zombie.
 * No se puede obtener botellas de Ominous.
+* La generacion de diamantes ha mejorado.
+* Se ha integrado de forma obligatoria el rebalance de aldeanos.
+* Se ha añadido el nuevo item: "Saco Sorpresa":
+	* Solo se puede encontrar en: Trial Chambers, Pesca general, Arqueologia y Ancient Citys
+	* Al usar este item, te dropeara un Bundle vacio y un Libro Encantado con Mending y Irrombilidad III juntos.
+	
 * Se añade una nueva variante de un Pillager, llamado "Pillager Bombero":
 	* Tiene 50 Corazones. (100 de vida)
 	* Puede lanzarte un item llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable.
@@ -235,8 +241,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Tortuga
 	* Wandering Trader
 	* Camello Husk
+	* Socrates
 
-* Los Happy Ghast ahora son Soul Ghast.
+* Los Happy Ghast se van a convertir en Soul Ghast, tendran 10 segundos antes de convertirse en uno.
 * Los Pollos son hostiles, explotan pero tienen un skin diferente.
 * Las Ovejas se convierten en "Pollys":
 	* Rompen cualquier bloque en su camino.
