@@ -255,6 +255,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 		* Hace 10 corazones de daño base. (20 de vida)
 		* No reciben daño de explosiones.
 		* Pueden volar.
+		* Al morir, genera un Ender Crystal.
 		
 * Los gatos y lobos se vuelven hostiles por la noche, estos tendran Fuerza V y Velocidad III. Vuelven a la normalidad en el dia.
 * Los Delfiles ahora son hostiles y si te golpean, sucedera esto:
@@ -263,10 +264,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los Piglins y Zombie Pigman ahora son hostiles, independientemente de lo que lleven y tienen Hachas de Netherite.
 * Los Piglins Brute dropean Manzanas Encantadas con un 20% de probabilidad. (Les afecta el looting)
 * Los Ahogados tienen armadura completa de diamante y dropean lingotes de oro en vez de cobre.
-* Los Zombies y Esqueletos ahora siempre spawnearan con lanzas y caballos esqueletos o zombies respectivos.
-* Los Caballos esqueletos y Caballos Zombies tienen los siguientes cambios:
+* Todos los tipos de Caballos y Camellos, ahora son Caballos Zombies o Caballos Esqueletos, y Camellos Zombies
+* Los Caballos esqueletos, Caballos Zombies y Camello Zombie tienen los siguientes cambios:
 	* Son hostiles
-	* Si te golpean, te daran Nauseas, Fatiga y Veneno Fatal durante 1 minuto y pueden generar un Zombie o Esqueleto respectivo encima suyo o en su posicion. Llevaran lanzas siempre.
+	* Si te golpean, te daran Nauseas, Fatiga y Veneno Fatal durante 1 minuto y generaran un mob en tu posicion respectivamente.
 	
 * El daño de temperatura aumenta y ahora hace 4 corazones de daño base y dura maximo 2 minutos.
 * Las arañas y arañas de cueva al golpear, genera un cubo de telaraña.
