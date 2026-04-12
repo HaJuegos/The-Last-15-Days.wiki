@@ -288,11 +288,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Creeper Mommy:
 		* En su version grande, tiene una explosion muy grande y al explotar, deja Bebes de un rango mas pequeño.
 		* Los pequeños tendran Velocidad V y Resistencia III.
+		* Es mejor que no esten cargados o que no los cargues porque puede ser peor.
 		
 	* Creeper Ninja:
 		* Este te puede detectar independientemente de la distancia y tendra invisibilidad, solo cuando estan cerca, seran visibles.
 		* Tienen Velocidad III.
 		* Estan Cargados.
+		* No tienen sonidos sino hasta morir.
 		
 * Los Aldeanos ya son hostiles.
 * Las manzanas encantadas ahora tienen 50% de probabilidad de darte Daño Instantaneo al ser consumido.
