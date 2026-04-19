@@ -307,13 +307,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Las pociones de las brujas ahora son de nivel X.
 * Se añaden los siguientes items:
 	* Polvo de Allay:
-		* Se consigue de un Allay quemado.
+		* Se consigue de un Allay al morir quemado.
 		* Se pueden comer y dan Levitacion I por 20 segundos.
-		* Se pueden cocinar para generar carbon natural.
+		* Se pueden cocinar para conseguir Carbon Vegetal.
 		
 	* Esencia de Allay:
 		* Se consigue por medio de la estanteria de pociones con un Polvo de Allay y una Pocion rara.
-		* Al consumirlo, te dara Resistencia V por 10 segundos, pero es mas lenta de consumir.
+		* Al consumirlo, te dara Resistencia V por 10 segundos y Levitacion III por 20 segundos, pero es mas lenta de consumir.
 		
 	* Soul Link:
 		* Este se craftea con 8 Polvos de Allay y un Totem.
