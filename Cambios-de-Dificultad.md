@@ -328,21 +328,27 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los Esqueletos del Wither ahora lanzaran Cabezas de Wither.
 * Los Esqueletos y Esqueletos Errantes ahora Lanzaran Bolas de Fuego.
 * Ahora los Zombies tienen Hachas de Diamante con Filo X y si te golpean, te desordenaran el inventario de forma aleatoria.
-* Los Piglins tienen un 1% de probabilidad de ser un Piglin Brute.
+* Los Piglins y Armorer Piglin tienen un 1% de probabilidad de ser un Piglin Brute.
 * Los Vex en vez de morir, se convierten en Allays cuando vienen de un Evocador y se van a despawnear.
 * Los Esqueletos y Esqueletos Errantes tienen un 10% de probabilidad de Soltar un Arco con Poder XII.
 * Se añade una nueva mecanica, cuando un jugador muere, se ejecuta "Las Marcas del Abismo"
 	* Estos efectos duran 2 minutos, son acumulables y te afectaran igualmente si no estas.
 	* Las mecanicas son:
-		* Garras del Vacio: Al obtener este debuff, tus items estan encerrados en tu inventario y te quitaran items stackeables por la mitad.
+		* Garras del Vacio: Al obtener este debuff, uno de tus items estan encerrados en tu inventario.
 		* Erosion del Alma: Al obtener este debuff, tu saturacion cae mas rapido.
 		* Sombras Voraces: Al obtener este debuff, todos los mobs que te ataquen obtendran velocidad y fuerza.
 		* Engaño del Coloso: Al obtener este debuff, te haras mas lento y te inflas un poco.
 		* Insaciable Hambre: Al obtener este debuff, empezaras a tener hambre constante, empezaras a comer sin que te des cuenta.
-		* Ojos del Abismo: Al obtener este debuff, la primera vez, te eliminara una fila del inventario, pero tranquilo, este son dropeados.
+		* Ojos del Abismo: Al obtener este debuff, la primera fila de tu inventario es bloqueada. Y progresivamente mas slots seran bloqueados en tu inventario si te afecta mas.
 		* Furia Desquiciada: Al obtener este debuff, la primera vez, pondra tu vision en roja reduciendola poco a poco, haras mas daño, pero tus herramientas tendran probabilidades de romperse.
 		
-	* Estas mecanicas mencionadas tienen niveles acumulables tanto de duracion como de nivel, entre mas nivel tengas, mas aumentara la intencidad del debuff.
+	* Estas mecanicas mencionadas tienen niveles acumulables tanto de duracion como de nivel, entre mas nivel tengas, mas aumentara la intencidad del debuff y su duracion.
+	
+* Se añade un nuevo item:
+	* Enciclopedia:
+		* Se consigue con 4 Almas de Fuego y un Libro con Pluma.
+		* Sirve principalmente para saber el estado de tus debuffs acumulados usando el item.
+		* No tiene durabilidad y se puede usar cuando quieras.
 	
 # Cambios del Dia 10:
 * Las Llamas ahora son hostiles y sus escupitajos hacen muchisimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estas cerca de ellas, explotaran.
