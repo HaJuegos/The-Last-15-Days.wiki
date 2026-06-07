@@ -334,13 +334,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Se añade una nueva mecanica, cuando un jugador muere, se ejecuta "Las Marcas del Abismo"
 	* Estos efectos duran 2 minutos, son acumulables y te afectaran igualmente si no estas.
 	* Las mecanicas son:
-		* Garras del Vacio: Al obtener este debuff, uno de tus items estan encerrados en tu inventario.
-		* Erosion del Alma: Al obtener este debuff, tu saturacion cae mas rapido.
-		* Sombras Voraces: Al obtener este debuff, todos los mobs que te ataquen obtendran velocidad y fuerza.
-		* Engaño del Coloso: Al obtener este debuff, te haras mas lento y te inflas un poco.
-		* Insaciable Hambre: Al obtener este debuff, empezaras a tener hambre constante, empezaras a comer sin que te des cuenta.
-		* Ojos del Abismo: Al obtener este debuff, la primera fila de tu inventario es bloqueada. Y progresivamente mas slots seran bloqueados en tu inventario si te afecta mas.
-		* Furia Desquiciada: Al obtener este debuff, la primera vez, pondra tu vision en roja reduciendola poco a poco, haras mas daño, pero tus herramientas tendran probabilidades de romperse.
+		* Garras del Vacio: Al obtener este debuff, uno de tus items estan encerrados en tu inventario. Poco a poco sera todo el inventario dependiendo el combo.
+		* Erosion del Alma: Al obtener este debuff, tu saturacion cae mas rapido. Y mucho mas intenso dependiendo el combo.
+		* Sombras Voraces: Al obtener este debuff, todos los mobs que te ataquen obtendran velocidad y fuerza. Y mucho mas intenso dependiendo el combo.
+		* Engaño del Coloso: Al obtener este debuff, te haras mas lento y te inflas un poco. Y mucho mas intenso dependiendo el combo.
+		* Insaciable Hambre: Al obtener este debuff, empezaras a tener hambre constante, empezaras a comer sin que te des cuenta. Y mucho mas intenso dependiendo el combo.
+		* Ojos del Abismo: Al obtener este debuff, la primera fila de tu inventario es bloqueada. Y progresivamente mas slots seran bloqueados en tu inventario si te afecta mas. Y poco a poco sera todo el inventario dependiendo el combo.
+		* Furia Desquiciada: Al obtener este debuff, la primera vez, pondra tu vision en roja reduciendola poco a poco, haras mas daño, pero tus herramientas tendran probabilidades de romperse y hasta cierto punto, tu armadura tambien dependiendo el combo.
 		
 	* Estas mecanicas mencionadas tienen niveles acumulables tanto de duracion como de nivel, entre mas nivel tengas, mas aumentara la intencidad del debuff y su duracion.
 	
@@ -358,10 +358,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 * Los Piglins Brutos han cambiado y ahora pueden hacer lo siguiente:
 	* Pueden usar Perlas Viscosas.
 	* Puede regenerarse comiendo comidas.
-	* Tiene armadura completa de netherite.
-	* Puede atacar de dos formas a melee:
-		* Usando un mazo con Wind Burst I. (20% de probabilidad)
-		* Usando un Martillo de Piglin.
+	* Tiene armadura completa de netherite con encantamientos poderosos y aleatorios.
+	* Puede atacar de varias formas en melee:
+		* Usar una Hacha de Netherite con encantamientos poderosos y aleatorios. (90% de probabilidad)
+		* Usar un Martillo de Piglin con encantamientos poderosos y aleatorios. (10% de probabilidad)
+		* Usar un Colmillo de Hoglin con encantamientos poderosos y aleatorios. (10% de probabilidad)
+		* Usar una Lanza de Netherite con encantamientos poderosos y aleatorios. (10% de probabilidad)
+		* Usar un mazo con Wind Burst I y con encantamientos poderosos y aleatorios. (10% de probabilidad)
 		
 	* Puede atacarte a distancia con un arco, usando las flechas:
 		* lentitud
