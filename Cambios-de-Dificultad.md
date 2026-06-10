@@ -409,9 +409,11 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	* Zorros
 	* Gallinas
 	
-* Las Cabras ahora tienen Fuerza X y son hostiles ahora.
+* Las Cabras ahora tienen Fuerza X.
 * Al dormir, hay un 70% de probabilidad de generar 3 Phantoms en tu posicion.
 * Al usar una caña de pescar, hay un 50% de probabilidad de generar una cabra en tu posicion.
+* Ya no se puede obtener la Armadura Cautelosa.
+* No es posible ir a las islas del End antes o despues de matar al Dragon.
 * El Ender Dragon ha cambiado y ahora se convierte en "RoyerBot" con los siguientes cambios:
 	* Tiene 1500 corazones. (3000 de vida)
 	* Al golpear a RoyerBot, tambien extiende el daño a quien lo este golpeando.
