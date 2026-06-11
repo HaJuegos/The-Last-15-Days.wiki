@@ -452,6 +452,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	
 # Cambios del Dia 12:
 * Todas las variantes de papas ya no son obtenibles.
+* Ya se puede ir a las Islas del End.
 * La papa envenenada da Resistencia V por 5 segundos y se puede comer cuando sea.
 * Al comer una zanahoria dorada te dara daño Instantaneo.
 * Comer Carnes cocinadas te dara Pocion Fatal por 1 minuto.
