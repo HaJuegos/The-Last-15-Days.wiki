@@ -443,3 +443,16 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Son hostiles
   - Si sus bolas de nieve te golpean, te teletransportan a su posición y te hacen mucho daño
   - Tienen Resistencia IV
+
+# Cambios del Día 13:
+
+> Nota: No existe registro publico de estos cambios. Por ende, el addon termina en el Dia 12. ¡Gracias por Jugar!
+
+# Cambios del Día 14:
+
+> Nota: No existe registro publico de estos cambios. Por ende, el addon termina en el Dia 12. ¡Gracias por Jugar!
+
+# Cambios del Día 15:
+> Nota: No existe registro publico de estos cambios. Por ende, el addon termina en el Dia 12. ¡Gracias por Jugar!
+
+- Att: HaJuegos
