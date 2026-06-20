@@ -143,6 +143,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Tienen equipado un "Martillo de Piglin".
 - Ahora los MagmaCubes pueden volar gracias a una hélice que tienen integrada.
 - Ahora los Wither pasan a convertirse en "King Wither":
+  - Sus cabezas de Wither explotan demasiado.
   - Porta la "Corona Infernal" que tiene las siguientes habilidades que se activarán cada 20 segundos:
     - Espíritu Rojo: Regenera brevemente la vida del Wither.
     - Espíritu Azul: Activa la habilidad de romper TODOS los bloques.
@@ -164,7 +165,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
       - No recibes daño de temperaturas.
     - No se puede quemar este item.
   - Corona Infernal Vacía:
-    - Se obtiene matando un King Wither, con un 60% de probabilidad. (Le afecta el looting)
+    - Se obtiene matando un King Wither.
   - Gema Infernal:
     - Estos items no se pueden quemar.
     - Son varios items individuales que son dropeados por varios mobs, les afecta el looting:
