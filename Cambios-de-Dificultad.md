@@ -28,15 +28,16 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Se añade una nueva mecánica llamada "Fast Totem":
   - Dicha mecánica con tu tecla de interacción permite el intercambio de ítems en la mano secundaria para los ítems que son permitidos en la segunda mano, de forma rápida y concisa.
 
-- Hay un bloqueo de la semilla por parte del texture pack, evitando filtraciones de la semilla del mundo.
 - Habrá un "Kit Inicial", cuyo kit se entrega la primera vez que entras en el mundo y te otorga los items:
   - 1 Totem.
   - 15 Zanahorias de Oro.
   - 1 cubeta de agua.
-  - 5 minutos de resistencia.
+  - 1 minuto de resistencia.
 
 - Está bloqueado temporalmente el portal al Nether y el End.
 - Ahora los aldeanos son mobs neutrales; eso quiere decir que, si los golpeas, se irán contra ti.
+- Los Esqueletos recuperan su ataque rapido.
+- Las explosiones hacen mas daño y bajo el agua.
 - Los aldeanos libreros fueron eliminados del mundo, incluyendo su variante zombie.
 - No se pueden obtener botellas de Ominous.
 - La generación de diamantes ha mejorado.
@@ -57,6 +58,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 1:
 
+- Se bloquea la exploracion y construccion en un radio de 510x510 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Los Peces Globos aparecen en todos lados donde haya agua.
 - Las Cabras, Abejas, Osos Polares y Ocelotes ahora son hostiles.
 - Se añade una nueva mecánica: "Daño por temperatura" que consiste en:
@@ -73,9 +75,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Phantoms ya no mueren por daño al fuego o lava.
 - Al minar un mineral de Diamante, pierdes un corazón.
 - Cuando un rayo caiga en un pararrayos, este explotará.
-- Se añade un nuevo item llamado: "Manzana de Hierro":
-  - Se craftea con 8 lingotes de Hierro y una manzana roja.
-  - Al comer la manzana, te otorga Resistencia II, Regeneración I y Absorción I por 30 segundos.
+- Ya no se puede obtener tridentes.
 
 # Cambios del Día 3:
 
@@ -93,9 +93,14 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - El daño de las ender pearl aumenta al usarlas.
 - Los Zombies pueden convertirse en Husk cuando spawnean
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
+- Los Iron Golemns no dropean hierro.
+- Se añade un nuevo item llamado: "Manzana de Hierro":
+  - Se craftea con 8 lingotes de Hierro y una manzana roja.
+  - Al comer la manzana, te otorga Resistencia II, Regeneración I y Absorción I por 30 segundos.
 
 # Cambios del Día 4:
 
+- Se bloquea la exploracion y construccion en un radio de 900x900 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Los Ravagers tienen Velocidad y Fuerza II.
 - Las Brujas tienen invisibilidad y se teletransportan como los Endermans. Ahora aparecen en islas champiñón. (Las Brujas de las Raids no se pueden teletransportar)
 - Los Evocadores cambiaron y pueden hacer esto:
@@ -333,6 +338,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 10:
 
+- Se bloquea la exploracion y construccion en un radio de 3000x3000 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estás cerca de ellas, explotarán.
 - Los Ravagers tienen Fuerza X, Impulso de Salto I y Resistencia III junto con todo lo anterior. Repelan los proyectiles y rompen todos los bloques a su paso.
 - Los Endermans ya no reciben daño de agua y lava o fuego. Tienen Fuerza V, Resistencia y Velocidad II. Ahora son mobs hostiles y no neutrales.
@@ -382,6 +388,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 11:
 
+- Se bloquea la exploracion y construccion en un radio de 4500x4500 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - El End ya está abierto para todos.
 - En el End, aparecen naturalmente los siguientes mobs:
   - Creepers (menos el de obsidiana)
