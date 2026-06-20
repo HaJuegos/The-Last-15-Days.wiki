@@ -50,6 +50,11 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Puede lanzarte un ítem llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable.
   - Tiene dos fases, una normal donde ataca a distancia y otra a la mitad de vida, donde se lanza hacia los jugadores para explotar.
   - Actualmente, no spawnean en el mundo.
+
+- Se añade una nueva variante de gato:
+  - Miembro de la comunidad:
+	- Es solo un reskin creada por @ShedowElFurro. Se obtiene renombrando a un gato como "miembro de la comunidad".
+	
 - Se añade un nuevo item:
   - Dinamita:
     - Este ítem solo es obtenible por medio de los Pillagers Bombarderos, pero no en este día.
@@ -386,6 +391,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Endermans.
   - Piglins Brutos.
   - Ravagers.
+  
+- Se añaden nuevos discos:
+  - Silla Remix:
+    - Se obtiene matando Skuartus con un 15% de probabilidad. (Afecta el looting)
+	
+  - Musica de Fiesta:
+    - Se obtiene matando Armorer Piglins con un 15% de probabilidad. (Afecta el looting)
 
 # Cambios del Día 11:
 
@@ -431,6 +443,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
       - Perlas Viscosas
       - Manzanas de Hierro
     - Puede generar trampas de osos, que te paralizan si caes en una durante 5 segundos y te harán daño progresivamente.
+  
+- Se añaden nuevos discos:
+  - Athazagoraphobia:
+    - Se obtiene matando el RoyerBot.
 
 # Cambios del Día 12:
 
@@ -451,6 +467,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Son hostiles
   - Si sus bolas de nieve te golpean, te teletransportan a su posición y te hacen mucho daño
   - Tienen Resistencia IV
+  
+- Se añaden nuevos discos:
+  - Disco Final:
+    - Se obtiene matando Shulkers con un 15% de probabilidad. (Afecta el looting)
 
 # Cambios del Día 13:
 
