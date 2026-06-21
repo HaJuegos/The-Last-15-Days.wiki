@@ -74,8 +74,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Si recibes daño de un Cactus o Bayas Dulces, recibirás Veneno Fatal y Lentitud por 10 segundos.
 - Ahora los Zorros son hostiles y se vuelven "Zorros Ladrones" que consisten en:
   - Si te atacan, te robarán un item de tu inventario y armadura con golpe.
-  - Hay un 90% de probabilidad de que suelte los items robados al morir.
+  - Hay un 10% de probabilidad de que al morir, no te dropee los items robados.
   - Si el Zorro ya no tiene espacio, dropeará el item robado.
+  - Si el Zorro te roba items, este es persistente en el mundo. Nunca va a despawnear.
 
 - Los Phantoms ya no mueren por daño al fuego o lava.
 - Al minar un mineral de Diamante, pierdes un corazón.
@@ -100,7 +101,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
 - Los Iron Golemns no dropean hierro.
 - Se añade un nuevo item llamado: "Manzana de Hierro":
-  - Se craftea con 8 lingotes de Hierro y una manzana roja.
+  - Se craftea con 8 bloques de hierro y una manzana de oro.
   - Al comer la manzana, te otorga Resistencia II, Regeneración I y Absorción I por 30 segundos.
 
 # Cambios del Día 4:
