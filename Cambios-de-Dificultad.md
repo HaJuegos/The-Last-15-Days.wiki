@@ -82,6 +82,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Al minar un mineral de Diamante, pierdes un corazón.
 - Cuando un rayo caiga en un pararrayos, este explotará.
 - Ya no se puede obtener tridentes.
+- Las abejas spawnean naturalmente en el mundo.
 
 # Cambios del Día 3:
 
@@ -194,6 +195,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 6:
 
+- Las abejas dejan de aparecer naturalmente en el mundo.
 - Ya se puede obtener netherite.
 - La netherite es irrompible.
 - El daño de Lava quitará 5 corazones por tick.
