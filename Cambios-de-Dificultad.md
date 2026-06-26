@@ -101,6 +101,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Zombies pueden convertirse en Husk cuando spawnean
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
 - Los Iron Golemns no dropean hierro.
+- No se puede generar un wither aun.
 - Se añade un nuevo item llamado: "Manzana de Hierro":
   - Se craftea con 8 bloques de hierro y una manzana de oro.
   - Al comer la manzana, te otorga Resistencia II, Regeneración I y Absorción I por 30 segundos.
@@ -114,6 +115,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Pueden generar Esqueletos del Wither de la misma forma que con los Vexs.
   - Tiene Resistencia II
   - Si estás muy cerca, empieza a atacar a distancia con un arco con Flechas de Daño Instantáneo II mientras vuela por los aires.
+  - Una vez golpeados, se enojaran y solo atacaran a distancia, agresivamente y trataran de matarte como puedan.
 
 - Los Pillagers ahora tienen Carga Rápida II.
 - Los Zorros ahora aparecen en las Islas Champiñón
@@ -143,21 +145,23 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Cuando la bola explote, cambiará los bloques cercanos a soul sand o bloques similares, generando también esqueletos, wither esqueletos o más fuego.
 - Ahora los Blaze se convierten en: "Lord Blaze":
   - Son lo mismo que un Blaze.
-  - Sus bolas de fuego explotan con un miniradio.
+  - Sus bolas de fuego explotan, no son tan peligrosas, pero rompen todos los bloques fuertes, incluido bedrock.
   - Pueden generar 4 Blazes normales.
 - Ahora aparece una nueva variante de Piglin: "Armorer Piglin":
   - Este cada 25 segundos, activará un evento que hará que en un radio de 20 bloques los Piglins cercanos tengan equipamiento aleatorio. Cambiando su comportamiento.
   - Tienen equipado un "Martillo de Piglin".
-- Ahora los MagmaCubes pueden volar gracias a una hélice que tienen integrada.
+- Ahora los MagmaCubes pueden volar gracias a una hélice que tienen integrada y solo el grande dropea items.
+- Ya se puede invocar al Wither.
 - Ahora los Wither pasan a convertirse en "King Wither":
   - Sus cabezas de Wither explotan demasiado.
-  - Porta la "Corona Infernal" que tiene las siguientes habilidades que se activarán cada 20 segundos:
+  - No puedes usar el Mazo o Lanzas contra el.
+  - Porta la "Corona Infernal" que tiene las siguientes habilidades que se activarán cada 15 o 20 segundos:
     - Espíritu Rojo: Regenera brevemente la vida del Wither.
     - Espíritu Azul: Activa la habilidad de romper TODOS los bloques.
     - Espíritu Amarillo: Agrega un efecto negativo aleatorio a los mobs cercanos en un radio de 20 bloques. El nivel y duración puede variar entre 1-5 minutos y I a III niveles.
     - Espíritu Naranja: Revuelve el inventario de los jugadores cercanos en un radio de 15 bloques.
 - Se añade a Sócrates:
-  - Tiene una probabilidad de aparecer en la posición de un Wandering Trader.
+  - Aparece con un 20% de probabilidad en lugar de un Wandering Trader.
   - Tiene varios intercambios para ofrecerte.
   - Puede filosofar y eso.
   - Se roba todo.
@@ -209,9 +213,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Aparecen con menos frecuencia.
   - Tienen Fuerza, Resistencia y Velocidad III.
   - Su rango de daño ha aumentado.
-  - No puede recibir daño por proyectiles.
+  - No puede recibir daño por proyectiles ni magia.
   - Si golpean, romperán bloques cercanos.
-  - Si mueren, tienen un 30% de probabilidad de dropear un "Colmillo de Hoglin".
+  - Si mueren, tienen un 15% de probabilidad de dropear un "Colmillo de Hoglin".
     - Viene por defecto con los encantamientos: Daño a Artrópodos, Castigo y Filo V.
 - Aparece un nuevo item llamado: "Colmillo de Hoglin"
   - Hace 10 corazones de daño base.
@@ -347,6 +351,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 10:
 
+- La mesa de encantamientos ya no se puede usar, ha desaparecido.
+- Ahora los Soul Ghast aparecen en todos el nether.
 - Se bloquea la exploracion y construccion en un radio de 3000x3000 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estás cerca de ellas, explotarán.
 - Los Ravagers tienen Fuerza X, Impulso de Salto I y Resistencia III junto con todo lo anterior. Repelan los proyectiles y rompen todos los bloques a su paso.
