@@ -60,6 +60,12 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Este ítem solo es obtenible por medio de los Pillagers Bombarderos, pero no en este día.
     - Normalmente, se obtiene su estado apagado; se tiene que encender con un mechero colocándolo en el suelo.
     - Si lo rompes al encenderlo, obtienes el ítem lanzable.
+	
+  - Banano:
+	- Da Regeneracion V por 1 minuto.
+	- No se puede obtener, a menos que te llames "TheShadowcat318". Viene incluido en el kit inicial.
+	- Se puede comer.
+	> Nota de Ha Juegos: Este es un item de perdon para TheShadowcat318 por no dejarlo jugar el Wither en un server test jejej.
 
 # Cambios del Día 1:
 
@@ -113,7 +119,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las Brujas tienen invisibilidad y se teletransportan como los Endermans. Ahora aparecen en islas champiñón. (Las Brujas de las Raids no se pueden teletransportar)
 - Los Evocadores cambiaron y pueden hacer esto:
   - Pueden generar Esqueletos del Wither de la misma forma que con los Vexs.
-  - Tiene Resistencia II
+  - Tiene Resistencia II.
   - Si estás muy cerca, empieza a atacar a distancia con un arco con Flechas de Daño Instantáneo II mientras vuela por los aires.
   - Una vez golpeados, se enojaran y solo atacaran a distancia, agresivamente y trataran de matarte como puedan.
 
@@ -128,6 +134,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Calavera de Piedra:
     - Se craftea con 2 de Piedra Lisa, 3 de Piedra y 3 de Roca. (Cobblestone)
     - Sirve para crear la "Calavera de Invocación".
+	
   - Calavera de Invocación:
     - Se craftea con 2 bloques de esmeralda, 3 esmeraldas, 2 ballestas y 1 bloque de diamante.
     - Se usa con tu tecla de interacción que te dará el efecto de Raid Omen durante 10 segundos y Trial Omen durante 15 minutos, sus niveles son aleatorios, y te quitará un corazón.
@@ -143,29 +150,36 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Su explosión es alta, y recibes lentitud IV.
   - Puede dropear un Alma de Fuego.
   - Cuando la bola explote, cambiará los bloques cercanos a soul sand o bloques similares, generando también esqueletos, wither esqueletos o más fuego.
+  
 - Ahora los Blaze se convierten en: "Lord Blaze":
   - Son lo mismo que un Blaze.
   - Sus bolas de fuego explotan, no son tan peligrosas, pero rompen todos los bloques fuertes, incluido bedrock.
   - Pueden generar 4 Blazes normales.
+  
 - Ahora aparece una nueva variante de Piglin: "Armorer Piglin":
   - Este cada 25 segundos, activará un evento que hará que en un radio de 20 bloques los Piglins cercanos tengan equipamiento aleatorio. Cambiando su comportamiento.
   - Tienen equipado un "Martillo de Piglin".
+ 
+- Los Piglins, Blazes y Ghast hacen x5 de daño.
 - Ahora los MagmaCubes pueden volar gracias a una hélice que tienen integrada y solo el grande dropea items.
 - Ya se puede invocar al Wither.
 - Ahora los Wither pasan a convertirse en "King Wither":
   - Sus cabezas de Wither explotan demasiado.
   - No puedes usar el Mazo o Lanzas contra el.
+  - Si te ataca con su dash, te dara Levitacion I por unos segundos.
   - Porta la "Corona Infernal" que tiene las siguientes habilidades que se activarán cada 15 o 20 segundos:
     - Espíritu Rojo: Regenera brevemente la vida del Wither.
     - Espíritu Azul: Activa la habilidad de romper TODOS los bloques.
     - Espíritu Amarillo: Agrega un efecto negativo aleatorio a los mobs cercanos en un radio de 20 bloques. El nivel y duración puede variar entre 1-5 minutos y I a III niveles.
     - Espíritu Naranja: Revuelve el inventario de los jugadores cercanos en un radio de 15 bloques.
+	
 - Se añade a Sócrates:
   - Aparece con un 20% de probabilidad en lugar de un Wandering Trader.
   - Tiene varios intercambios para ofrecerte.
   - Puede filosofar y eso.
-  - Se roba todo.
-- Todos los mobs previamente mencionados ahora tienen x2 de vida.
+  - Se roba items en el suelo y no los dropea.
+  
+- Los Slimes ahora hacen mas daño, son agresivos y te daran Veneno II al golpearte.
 - Se añaden nuevos items:
   - Corona Infernal:
     - Se fabrica con 3 Gemas Infernales, 1 Alma de Fuego y una Corona Infernal Vacía.
@@ -175,21 +189,27 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
       - Resistencia al Fuego.
       - No recibes daño de temperaturas.
     - No se puede quemar este item.
+	
   - Corona Infernal Vacía:
     - Se obtiene matando un King Wither.
+	
   - Gema Infernal:
     - Estos items no se pueden quemar.
     - Son varios items individuales que son dropeados por varios mobs, les afecta el looting:
       - Lord Blaze: 30% de probabilidad.
       - Armorer Piglins: 30% de probabilidad.
       - Magma Cubes: 30% de probabilidad.
+	  
   - Alma de Fuego:
     - Se obtiene al matar a un Soul Ghast con un 50% de probabilidad. (le afecta el looting)
     - Este item no se puede quemar.
+	
   - Martillo de Piglin:
     - Hace 8 de daño base, y es considerado una espada.
+	
   - Slime Derretido:
     - Se obtiene cocinando bolas de slimes en hornos o cualquier otra variante.
+	
   - Perla Viscosa:
     - Puede generar un Slime al teletransportarte.
     - Es más rápida que una Ender Pearl.
@@ -207,8 +227,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Al minar Ancient Debris, pondrá lava en su lugar y un Silverfish.
 - Los Endermites y Silverfish ahora tienen los siguientes cambios:
   - No reciben daño por fuego.
-  - Hacen 6 corazones de daño (12 de vida).
+  - Hacen 20 corazones de daño. (10 de vida)
   - Son más rápido.
+  - Tienen 120 de vida. (60 Corazones)
+  
 - Los Hoglins ahora tienen los siguientes cambios:
   - Aparecen con menos frecuencia.
   - Tienen Fuerza, Resistencia y Velocidad III.
@@ -217,6 +239,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si golpean, romperán bloques cercanos.
   - Si mueren, tienen un 15% de probabilidad de dropear un "Colmillo de Hoglin".
     - Viene por defecto con los encantamientos: Daño a Artrópodos, Castigo y Filo V.
+	
 - Aparece un nuevo item llamado: "Colmillo de Hoglin"
   - Hace 10 corazones de daño base.
   - Tiene la misma durabilidad de una espada de netherite.
@@ -266,9 +289,11 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - No reciben daño de explosiones.
     - Pueden volar.
     - Al morir, genera un Ender Crystal.
+	
 - Los gatos y lobos se vuelven hostiles por la noche, estos tendrán Fuerza V y Velocidad III. Vuelven a la normalidad en el día.
 - Los Delfines ahora son hostiles y si te golpean, sucederá esto:
   - Te quitarán la respiración acuática durante 2 minutos, este tiempo es acumulable por golpe.
+  
 - Los Piglins y Zombie Pigman ahora son hostiles, independientemente de lo que lleven y tienen Hachas de Netherite.
 - Los Piglins Brute dropean Manzanas Encantadas con un 20% de probabilidad. (Les afecta el looting)
 - Los Ahogados tienen armadura completa de diamante y dropean lingotes de oro en vez de cobre.
@@ -276,6 +301,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Caballos esqueletos, Caballos Zombies y Camello Zombie tienen los siguientes cambios:
   - Son hostiles
   - Si te golpean, te darán Náuseas, Fatiga y Veneno Fatal durante 1 minuto y generarán un mob en tu posición respectivamente.
+  
 - El daño de temperatura aumenta y ahora hace 4 corazones de daño base y dura máximo 2 minutos.
 - Las arañas y arañas de cueva al golpear, genera un cubo de telaraña.
 
@@ -286,19 +312,24 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Si explota, deja una nube de daño constante que te quitará 4 corazones por tick en un radio de 12 bloques.
     - Los bloques rotos serán reemplazados por un "Charco de Ácido":
       - Si pasas por encima tendrás Veneno Fatal IV permanente.
+	  
   - Creeper Obsidiana:
     - Si explota, genera un cubo de obsidiana que rompe todo a su paso.
+	
   - Creeper Debuff:
     - Al explotar, genera una nube negra de un radio de 12 bloques que te añade todos los efectos negativos del juego durante 10 segundos.
+	
   - Creeper Mommy:
     - En su versión grande, tiene una explosión muy grande y al explotar, deja Bebés de un rango más pequeño.
     - Los pequeños tendrán Velocidad V y Resistencia III.
     - Es mejor que no estén cargados o que no los cargues porque puede ser peor.
+	
   - Creeper Ninja:
     - Este te puede detectar independientemente de la distancia y tendrá invisibilidad, solo cuando están cerca, serán visibles.
     - Tienen Velocidad III.
     - Están cargados.
     - No tienen sonidos sino hasta morir.
+	
 - Los Aldeanos ya son hostiles.
 - Las manzanas encantadas ahora tienen 50% de probabilidad de darte Daño Instantáneo al ser consumido.
 - Las manzanas doradas ahora dan regeneración III por 7 segundos, Resistencia I por 1 minuto, Absorción II por 2 minutos.
@@ -306,15 +337,18 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las Arañas de Cueva ahora tiene Fuerza III y Velocidad II. Tienen encima un Zombie Aldeano Bebé y tiene lo siguiente:
   - Armadura de diamante con Protección IV.
   - Si la araña o el zombie te atacan, te eliminarán todos los efectos.
+  
 - Las pociones de las brujas ahora son de nivel X.
 - Se añaden los siguientes items:
   - Polvo de Allay:
     - Se consigue de un Allay al morir quemado.
     - Se pueden comer y dan Levitación I por 20 segundos.
     - Se pueden cocinar para conseguir Carbón Vegetal.
+	
   - Esencia de Allay:
     - Se consigue por medio de la estantería de pociones con un Polvo de Allay y una Poción rara.
     - Al consumirlo, te dará Resistencia V por 10 segundos y Levitación III por 20 segundos, pero es más lenta de consumir.
+	
   - Soul Link:
     - Este se craftea con 8 Polvos de Allay y un Totem.
     - Al usarlo, te quitará media vida y permitirá revivir un jugador muerto, con la condición de que si el muere nuevamente, tu también lo harás y también pasará lo mismo si tu mueres.
@@ -322,6 +356,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 9:
 
+- Ahora los Cubos de Asufre explotan cada 5 minutos con un poder enorme.
 - Los Pandas tienen el mismo empuje de las Vacas.
 - Los Gatos generan Creepers por la noche cada 15 segundos, pero no de forma permanente, estos creepers pueden despawnear abruptamente.
 - Los Phantoms ahora tienen un Esqueleto de wither encima.
@@ -343,6 +378,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Ojos del Abismo: Al obtener este debuff, la primera fila de tu inventario es bloqueada. Y progresivamente más slots serán bloqueados en tu inventario si te afecta más. Y poco a poco será todo el inventario dependiendo el combo.
     - Furia Desquiciada: Al obtener este debuff, la primera vez, pondrá tu visión en roja reduciéndola poco a poco, harás más daño, pero tus herramientas tendrán probabilidades de romperse y hasta cierto punto, tu armadura también dependiendo el combo.
   - Estas mecánicas mencionadas tienen niveles acumulables tanto de duración como de nivel, entre más nivel tengas, más aumentará la intensidad del debuff y su duración.
+  
 - Se añade un nuevo item:
   - Enciclopedia:
     - Se consigue con 4 Almas de Fuego y un Libro con Pluma.
@@ -352,7 +388,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 # Cambios del Día 10:
 
 - La mesa de encantamientos ya no se puede usar, ha desaparecido.
-- Ahora los Soul Ghast aparecen en todos el nether.
+- Ahora los Soul Ghast aparecen en todo el nether.
 - Se bloquea la exploracion y construccion en un radio de 3000x3000 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estás cerca de ellas, explotarán.
 - Los Ravagers tienen Fuerza X, Impulso de Salto I y Resistencia III junto con todo lo anterior. Repelan los proyectiles y rompen todos los bloques a su paso.
@@ -379,11 +415,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Solo recibe daño de explosiones.
   - Tiene 100 corazones de vida (200 de vida)
   - Tiene una probabilidad de aparecer con un totem.
+  
 - Las manzanas de hierro cambiaron y ahora tienen estos efectos:
   - Health Boost V durante 30 segundos.
-  - Vida Instantanea I durante 5 segundos.
+  - Vida Instantanea I durante 3 segundos.
   - Resistencia III durante 30 segundos.
   - Regeneración III durante 5 segundos.
+  
 - Ya no se pueden craftear Manzanas de Hierro.
 - Aparece una nueva armadura:
   - Armadura Cautelosa:
@@ -394,6 +432,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Si tienes puesto el Kit completo, tendrás Health Boost III, pero si no, tendrás Veneno Fatal I en el End.
     - Es irrompible.
     - No se puede quemar.
+	
 - Para obtener la Armadura Cautelosa debes matar los siguientes mobs son las siguientes probabilidades:
   - Todos los mobs tienen un 50% de probabilidad, les afecta el looting.
   - Llama.
@@ -416,11 +455,22 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Creepers (menos el de obsidiana)
   - Zorros
   - Gallinas
+  
 - Las Cabras ahora tienen Fuerza X.
 - Al dormir, hay un 70% de probabilidad de generar 3 Phantoms en tu posición.
 - Al usar una caña de pescar, hay un 50% de probabilidad de generar una cabra en tu posición.
 - Ya no se puede obtener la Armadura Cautelosa.
 - No es posible ir a las islas del End antes o después de matar al Dragón.
+- En el End ahora aparece una nueva estructura:
+	- La Casa de Enfermera:
+		- Dentro de esta habra un cofre con varios loot.
+		- Un Estante de Armadura con Armadura chetada y varianda.
+		- Un NPC llamado: "Enfermera Brillante"
+			- Esta misma si le das un diamante, te dara por 5 minutos:
+				- Regeneracion V por 
+				- Resistencia IV
+				- Fuerza IV
+	
 - El Ender Dragón ha cambiado y ahora se convierte en "RoyerBot" con los siguientes cambios:
   - Tiene 1500 corazones. (3000 de vida)
   - Al golpear a RoyerBot, también extiende el daño a quien lo este golpeando.
