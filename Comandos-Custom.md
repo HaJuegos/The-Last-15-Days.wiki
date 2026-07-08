@@ -1,0 +1,29 @@
+## Comandos disponibles en el add-on
+
+> **Aviso importante:** Todos los comandos detallados a continuación requieren que el mundo tenga los **Trucos Activados** y que el jugador que los ejecute cuente con permisos de **Operador**.
+
+---
+
+### `/autoban`
+Activa o desactiva el sistema de baneo automático en el servidor.
+
+* **Sintaxis:** `/autoban <banState: boolean>`
+* **Notas adicionales:**
+  * Por defecto, este sistema siempre esta **activado** en mundos nuevos.
+  * El valor que asignes es persistente (se conservará en el mundo hasta que decidas cambiarlo nuevamente mediante este comando).
+
+---
+
+### `/hitboxes`
+Altera el estado visible de las hitboxes para un jugador en específico.
+
+* **Sintaxis:** `/hitboxes <player: PlayerName> <state: boolean>`
+
+---
+
+### `/fastitems`
+Permite personalizar la lista de ítems que funcionan con el sistema de cambio rápido.
+
+* **Sintaxis:** `/fastitems <itemName: ItemString>...`
+* **Notas adicionales:**
+  * Por defecto, la lista de cambio rápido incluye: **Tótems, Escudos, Flechas y Cohetes** *(Los cohetes solo aplican hasta el Día 12)*.
