@@ -6,6 +6,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - El mundo está por defecto en modo Hardcore; si mueres, no podrás entrar nuevamente al mundo/servidor.
   > Nota: El mundo realmente no se vuelve Hardcore vanilla, es una adaptación personalizada.
+  
 - Por defecto, estas reglas se aplican en el mundo siempre:
   - Se quita el feedback de los comandos.
   - Siempre habrá ciclo de día y noche, también con la lluvia.
@@ -18,6 +19,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - No hay efecto del border.
   - Se muestran coordenadas, días de juego y tags de ítems siempre.
   - El radio de spawn inicial es de 2 bloques.
+  - Un contador de vivos y muertos.
 
 - Cuando un jugador muere, sucede un nuevo evento llamado: "Resquicio Infernal" que consiste en esto:
 - Dará ceguera y náuseas durante 10 segundos a todos los jugadores.
@@ -25,8 +27,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - En la posición del jugador muerto, dejará un mob llamado "Alma en pena", que contendrá todos los ítems de dicho jugador muerto.
 
 - Para pasar la noche, ahora, en vez de que todos duerman a la vez, se necesita solo un jugador para dormir, pero no será de forma instantánea, sino procedural, hasta hacerse de día. Esto no pasará las tormentas.
-- Se añade una nueva mecánica llamada "Fast Totem":
+- Se añade una nueva mecánica llamada "Fast Items" o "Items Rapidos":
   - Dicha mecánica con tu tecla de interacción permite el intercambio de ítems en la mano secundaria para los ítems que son permitidos en la segunda mano, de forma rápida y concisa.
+  - Esta mecanica se puede modificar usando el comando `/fastitems` con permisos de administrador.
+  > Nota: Para mas informacion sobre los comandos custom [Revisa la pagina correspondiente](https://github.com/HaJuegos/The-Last-15-Days/wiki/Comandos-Custom).
 
 - Habrá un "Kit Inicial", cuyo kit se entrega la primera vez que entras en el mundo y te otorga los items:
   - 1 Totem.
@@ -41,30 +45,35 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los aldeanos libreros fueron eliminados del mundo, incluyendo su variante zombie.
 - No se pueden obtener botellas de Ominous.
 - La generación de diamantes ha mejorado.
+- Todas las explosiones funcionan bajo el agua, es decir, el agua no detiene el daño que provocan.
 - Se ha integrado de forma obligatoria el rebalance de aldeanos.
-- Se ha añadido el nuevo ítem: "Saco Sorpresa":
-  - Solo se puede encontrar en: Trial Chambers, Pesca general, Arqueología y Ancient Cities
-  - Al usar este ítem, te dropeará un Bundle vacío y un Libro Encantado con Mending e Irrompibilidad III juntos.
-- Se añade una nueva variante de un Pillager, llamado "Pillager Bombardero":
-  - Tiene 50 corazones. (100 de vida)
-  - Puede lanzarte un ítem llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable.
-  - Tiene dos fases, una normal donde ataca a distancia y otra a la mitad de vida, donde se lanza hacia los jugadores para explotar.
-  - Actualmente, no spawnean en el mundo.
+- Se añade un nuevo NPC inicial en el mundo:
+  - RoyerBot:
+	- Es pacifico, le puedes dar conversa como un NPC cualquiera.
+	- Todos los dias te dara un regalo.
 
 - Se añade una nueva variante de gato:
   - Miembro de la comunidad:
-	- Es solo un reskin creada por @ShedowElFurro. Se obtiene renombrando a un gato como "miembro de la comunidad".
+	- Es solo un reskin creada por @ShedowElFurro. Se obtiene renombrando a un gato como `miembro de la comunidad`.
 	
-- Se añade un nuevo item:
-  - Dinamita:
-    - Este ítem solo es obtenible por medio de los Pillagers Bombarderos, pero no en este día.
-    - Normalmente, se obtiene su estado apagado; se tiene que encender con un mechero colocándolo en el suelo.
-    - Si lo rompes al encenderlo, obtienes el ítem lanzable.
-	
+- Se añaden nuevos items:
+  - Saco Sorpresa:
+    - Solo se puede encontrar en: Trial Chambers, Pesca general, Arqueología y Ancient Cities.
+    - Al usar este ítem, te dropeará un Bundle vacío y un Libro Encantado con Mending e Irrompibilidad III juntos.
+
   - Banano:
-	- Da Regeneracion V por 1 minuto.
-	- No se puede obtener, a menos que te llames "TheShadowcat318". Viene incluido en el kit inicial.
+	- Da los siguientes efectos por un 1 minuto:
+	    - Absorción IV.
+	    - Regeneracion V.
+	    - Resistencia III.
+	    - Prisa Minera X.
+	    - Health Boost IV.
+	    - Fuerza V.
+	    - Bad Omen.
+		
+	- Para el jugador `TheShadowcat318` ya viene incluido en el kit inicial, puede tocar entre 1 a 4 unidades.
 	- Se puede comer.
+	- Se puede encontrar de forma MUY rara, en los trial chambers. (0.5% de probabilidad)
 	> Nota de Ha Juegos: Este es un item de perdon para TheShadowcat318 por no dejarlo jugar el Wither en un server test jejej.
 
 # Cambios del Día 1:
@@ -108,6 +117,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
 - Los Iron Golemns no dropean hierro.
 - No se puede generar un wither aun.
+- Los Slimes ahora tienen:
+	- Salto II
+	- Velocidad II
+	
 - Se añade un nuevo item llamado: "Manzana de Hierro":
   - Se craftea con 8 bloques de hierro y una manzana de oro.
   - Al comer la manzana, te otorga Resistencia II, Regeneración I y Absorción I por 30 segundos.
@@ -125,12 +138,22 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - Los Pillagers ahora tienen Carga Rápida II.
 - Los Zorros ahora aparecen en las Islas Champiñón
+- Se añade una nueva variante de un Pillager, llamado "Pillager Bombardero":
+  - Tiene 50 corazones. (100 de vida)
+  - Puede lanzarte un ítem llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable.
+  - Tiene dos fases, una normal donde ataca a distancia y otra a la mitad de vida, donde se lanza hacia los jugadores para explotar.
+
 - En una Raid, los mobs Illager no les afecta las explosiones de los Bombarderos.
 - Ahora las Raids pueden tener Pillager Bombarderos.
 - Ahora los Pillagers Bombarderos pueden spawnear naturalmente en Patrullas Pillager
 - Ahora los Pillagers Bombarderos dropean Dinamita Apagada.
 - Las Brujas en una Raid pueden dar invisibilidad a los Illagers.
 - Se añaden los nuevos items como:
+  - Dinamita:
+    - Este ítem solo es obtenible por medio de los Pillagers Bombarderos, pero no en este día.
+    - Normalmente, se obtiene su estado apagado; se tiene que encender con un mechero colocándolo en el suelo.
+    - Si lo rompes al encenderlo, obtienes el ítem lanzable.
+
   - Calavera de Piedra:
     - Se craftea con 2 de Piedra Lisa, 3 de Piedra y 3 de Roca. (Cobblestone)
     - Sirve para crear la "Calavera de Invocación".
