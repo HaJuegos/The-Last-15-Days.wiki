@@ -28,3 +28,12 @@ Permite personalizar la lista de ítems que funcionan con el sistema de cambio r
 * **Notas adicionales:**
   * El argumento `method` tiene dos valores: `add` es para añadir los items a la lista por defecto y `replace` es para reemplazar la lista por defecto.
   * Por defecto, la lista de cambio rápido incluye: **Tótems, Escudos, Flechas y Cohetes** *(Los cohetes solo aplican hasta el Día 12)*.
+
+---
+
+### `/checkdeaths`
+Permite revisar más a detalle todas las muertes registradas en el mundo.
+
+* **Sintaxis:** `/checkdeaths`
+* **Notas adicionales:**
+  * Este comando es principalmente usado como depuración en caso de querer comprobar las muertes que estén disponibles para el sistema del soul link.
