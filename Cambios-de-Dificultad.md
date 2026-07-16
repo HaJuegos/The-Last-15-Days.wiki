@@ -12,7 +12,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Siempre habrá ciclo de día y noche, también con la lluvia.
   - El crafteo se limitará solo a recetas desbloqueadas y las recetas se deben desbloquear.
   - Siempre habrá "mantener inventario" o "keepinventory", esto con fines técnicos.
-  - No habrá locator bar o barra localizadora.
   - Se quita el máximo de jugadores para dormir.
   - No habrá PVP.
   - La velocidad de ticks es de 2.
@@ -40,17 +39,17 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - Está bloqueado temporalmente el portal al Nether y el End.
 - Ahora los aldeanos son mobs neutrales; eso quiere decir que, si los golpeas, se irán contra ti.
-- Los Esqueletos recuperan su ataque rapido.
-- Las explosiones hacen mas daño y bajo el agua.
+- Todos los esqueletos recuperan su ataque rapido. (Min 1 segundo - Max 3 segundos)
+- Todas las explosiones afectan bajo el agua, asi que independientemente del bloque, este se rompera.
 - Los aldeanos libreros fueron eliminados del mundo, incluyendo su variante zombie.
 - No se pueden obtener botellas de Ominous.
-- La generación de diamantes ha mejorado.
-- Todas las explosiones funcionan bajo el agua, es decir, el agua no detiene el daño que provocan.
+- La generacion de minerales de diamante ahora es mas comun.
 - Se ha integrado de forma obligatoria el rebalance de aldeanos.
 - Se añade un nuevo NPC inicial en el mundo:
   - RoyerBot:
 	- Es pacifico, le puedes dar conversa como un NPC cualquiera.
 	- Todos los dias te dara un regalo.
+	- Solo hay uno en el mundo, una vez muerto. Ya no volvera.
 
 - Se añade una nueva variante de gato:
   - Miembro de la comunidad:
@@ -75,6 +74,14 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	- Se puede comer.
 	- Se puede encontrar de forma MUY rara, en los trial chambers. (0.5% de probabilidad)
 	> Nota de Ha Juegos: Este es un item de perdon para TheShadowcat318 por no dejarlo jugar el Wither en un server test jejej.
+
+- Se añade una nueva dimension:
+	- Los Backrooms:
+		- ¿Sabes el lore de los backrooms? Bueno, entonces no hace falta explicarte mas.
+		- Pueden aparecer entidaes randoms.
+		- Tiene cofres randoms con loot random.
+		- Si pasas mucho tiempo dentro, te dara Fatal Poison.
+		- Para salir de esta Dimension, solo relogea (Salir y entrar) el mundo.
 
 # Cambios del Día 1:
 
