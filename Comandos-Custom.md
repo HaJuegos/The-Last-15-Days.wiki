@@ -37,3 +37,12 @@ Permite revisar más a detalle todas las muertes registradas en el mundo.
 * **Sintaxis:** `/checkdeaths`
 * **Notas adicionales:**
   * Este comando es principalmente usado como depuración en caso de querer comprobar las muertes que estén disponibles para el sistema del soul link.
+
+---
+
+### `/seed`
+Permite revisar la semilla del mundo.
+
+* **Sintaxis:** `/seed`
+* **Notas adicionales:**
+  * No existía en vanilla, así que lo hice.
