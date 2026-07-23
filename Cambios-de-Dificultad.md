@@ -115,7 +115,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si te ataca un Stray: Lentitud IV durante 30 segundos.
   - Si te ataca un Parched: Debilidad IV durante 30 segundos.
   - Si te ataca un Bogged: Veneno IV durante 30 segundos.
-  - Si te ataca un Slime: Oozing IV durante 30 segundos.
+  - Si te ataca un Slime: Veneno IV durante 30 segundos.
   - Si te ataca un Magma Cube: Te quema por 30 segundos.
 
 - Los Esqueletos del Wither aparecen en el Overworld, con equipamiento de hierro y espada de diamante Filo V.
@@ -209,7 +209,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Puede filosofar y eso.
   - Se roba items en el suelo y no los dropea.
   
-- Los Slimes ahora hacen mas daño, son agresivos y te daran Veneno II al golpearte.
+- Los Slimes ahora son mas agresivos.
 - Se añaden nuevos items:
   - Corona Infernal:
     - Se fabrica con 3 Gemas Infernales, 1 Alma de Fuego y una Corona Infernal Vacía.
@@ -448,7 +448,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   
 - Las manzanas de hierro cambiaron y ahora tienen estos efectos:
   - Health Boost V durante 30 segundos.
-  - Vida Instantanea I durante 3 segundos.
+  - Vida Instantanea I durante 1 segundos.
   - Resistencia III durante 30 segundos.
   - Regeneración III durante 5 segundos.
   
@@ -480,7 +480,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 # Cambios del Día 11:
 
 - Se bloquea la exploracion y construccion en un radio de 4500x4500 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
-- El End ya está abierto para todos.
+- El End ya está abierto para todos, este es el bioma mas frio y afecta la temperatura, el agua no es persistente.
 - En el End, aparecen naturalmente los siguientes mobs:
   - Creepers (menos el de obsidiana)
   - Zorros
@@ -500,10 +500,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 				- Regeneracion V por 
 				- Resistencia IV
 				- Fuerza IV
+			- No puedes spamear su tradeo siempre, debes esperar 5 segundos.
 	
 - El Ender Dragón ha cambiado y ahora se convierte en "RoyerBot" con los siguientes cambios:
   - Tiene 1500 corazones. (3000 de vida)
-  - Al golpear a RoyerBot, también extiende el daño a quien lo este golpeando.
+  - Le afecta el daño de artropodos.
+  - Al golpear a RoyerBot, también extiende el daño a quien lo este golpeando con probabilidad de que ocurra o no.
+  - RoyerBot te puede lanzar hacia los aires de forma random si te ataca con su cuerpo.
   - Las bolas del dragón tienen cambios y ahora harán lo siguiente:
     - Normalmente las bolas al golpear algo:
       - Nube de daño morada normal.
@@ -531,7 +534,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
       - Manzanas encantadas
       - Perlas Viscosas
       - Manzanas de Hierro
-    - Puede generar trampas de osos, que te paralizan si caes en una durante 5 segundos y te harán daño progresivamente.
+    - Puede generar trampas de osos, que te paralizan si caes en una durante 5 segundos y te harán daño progresivamente. Estos pueden ser eliminados si los golpeas.
   
 - Se añaden nuevos discos:
   - Athazagoraphobia:
