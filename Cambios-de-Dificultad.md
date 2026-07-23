@@ -100,7 +100,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si el Zorro ya no tiene espacio, dropeará el item robado.
   - Si el Zorro te roba items, este es persistente en el mundo. Nunca va a despawnear.
 
-- Los Phantoms ya no mueren por daño al fuego o lava.
+- Los Phantoms ya no mueren por daño al fuego o lava, y son mas constantes al atacar.
 - Al minar un mineral de Diamante, pierdes un corazón.
 - Cuando un rayo caiga en un pararrayos, este explotará.
 - Ya no se puede obtener tridentes.
