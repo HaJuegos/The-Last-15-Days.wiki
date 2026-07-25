@@ -85,7 +85,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 1:
 
-- Se bloquea la exploracion y construccion en un radio de 510x510 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
+- Se bloquea la exploracion y construccion en un radio de 5000x5000 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Los Peces Globos aparecen en todos lados donde haya agua.
 - Las Cabras, Abejas, Osos Polares y Ocelotes ahora son hostiles.
 - Se añade una nueva mecánica: "Daño por temperatura" que consiste en:
@@ -134,7 +134,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 4:
 
-- Se bloquea la exploracion y construccion en un radio de 900x900 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Los Ravagers tienen Velocidad y Fuerza II.
 - Las Brujas tienen invisibilidad y se teletransportan como los Endermans. Ahora aparecen en islas champiñón. (Las Brujas de las Raids no se pueden teletransportar)
 - Los Evocadores cambiaron y pueden hacer esto:
@@ -398,7 +397,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Vex en vez de morir, se convierten en Allays cuando vienen de un Evocador y se van a despawnear.
 - Los Esqueletos y Esqueletos Errantes tienen un 10% de probabilidad de Soltar un arco con Poder XII.
 - Se añade una nueva mecánica, cuando un jugador muere, se ejecuta "Las Marcas del Abismo"
-  - Estos efectos duran 2 minutos, son acumulables y te afectarán igualmente si no estás.
+  - Estos efectos duran 10 minutos, son acumulables y te afectarán igualmente si no estás.
   - Las mecánicas son:
     - Garras del Vacio: Al obtener este debuff, uno de tus items están encerrados en tu inventario. Poco a poco será todo el inventario dependiendo el combo.
     - Erosion del Alma: Al obtener este debuff, tu saturación cae más rápido. Y mucho más intenso dependiendo el combo.
@@ -419,7 +418,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - La mesa de encantamientos ya no se puede usar, ha desaparecido.
 - Ahora los Soul Ghast aparecen en todo el nether.
-- Se bloquea la exploracion y construccion en un radio de 3000x3000 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
 - Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estás cerca de ellas, explotarán.
 - Los Ravagers tienen Fuerza X, Impulso de Salto I y Resistencia III junto con todo lo anterior. Repelan los proyectiles y rompen todos los bloques a su paso.
 - Los Endermans ya no reciben daño de agua y lava o fuego. Tienen Fuerza V, Resistencia y Velocidad II. Ahora son mobs hostiles y no neutrales.
@@ -479,7 +477,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 11:
 
-- Se bloquea la exploracion y construccion en un radio de 4500x4500 en x,z. Y en altura maxima de 120. Esto aplica a todas las dimensiones.
+- El bloqueo de construccion y exploracion se ha quitado.
 - El End ya está abierto para todos, este es el bioma mas frio y afecta la temperatura, el agua no es persistente.
 - En el End, aparecen naturalmente los siguientes mobs:
   - Creepers (menos el de obsidiana)
