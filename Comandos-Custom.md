@@ -55,3 +55,4 @@ Con fines de depuración, permite la eliminación de datos internos de jugadores
 * **Sintaxis:** `/changedeaths`
 * **Notas adicionales:**
   * Es un formulario; se pedirá dos veces la confirmación en caso de ser un error. Esta acción es permanente.
+  * Esto no actualiza el scoreboard visible para todos los jugadores; eso requiere un cambio manual.
