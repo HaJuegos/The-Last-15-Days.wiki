@@ -46,3 +46,12 @@ Permite revisar la semilla del mundo.
 * **Sintaxis:** `/seed`
 * **Notas adicionales:**
   * No existía en vanilla, así que lo hice.
+  
+---
+
+### `/changedeaths`
+Con fines de depuración, permite la eliminación de datos internos de jugadores que hayan muerto previamente en el add-on, por si algo sale mal.
+
+* **Sintaxis:** `/changedeaths`
+* **Notas adicionales:**
+  * Es un formulario; se pedirá dos veces la confirmación en caso de ser un error. Esta acción es permanente.
