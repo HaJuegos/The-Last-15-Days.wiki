@@ -154,7 +154,26 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Ahora los Pillagers Bombarderos pueden spawnear naturalmente en Patrullas Pillager
 - Ahora los Pillagers Bombarderos dropean Dinamita Apagada.
 - Las Brujas en una Raid pueden dar invisibilidad a los Illagers.
-- Se añaden los nuevos items como:
+- Se añade un nuevo mob secreto:
+	- Garfield:
+		- Añadele una etiqueta con el nombre `Garfield` a un gato.
+		- Buena suerte.
+
+- Se añaden los nuevos items los cuales son:
+  - Polvo de Allay:
+    - Se consigue de un Allay al morir quemado.
+    - Se pueden comer y dan Levitación I por 20 segundos.
+    - Se pueden cocinar para conseguir Carbón Vegetal.
+	
+  - Esencia de Allay:
+    - Se consigue por medio de la estantería de pociones con un Polvo de Allay y una Poción rara.
+    - Al consumirlo, te dará Resistencia V por 10 segundos y Levitación III por 20 segundos, pero es más lenta de consumir.
+	
+  - Soul Link:
+    - Este se craftea con 8 Polvos de Allay y un Totem.
+    - Al usarlo, te quitará media vida y permitirá revivir un jugador muerto, con la condición de que si el muere nuevamente, tu también lo harás y también pasará lo mismo si tu mueres.
+    - No se puede volver a usar este item nuevamente si ya fue usado previamente.
+	
   - Dinamita:
     - Este ítem solo es obtenible por medio de los Pillagers Bombarderos, pero no en este día.
     - Normalmente, se obtiene su estado apagado; se tiene que encender con un mechero colocándolo en el suelo.
@@ -368,20 +387,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si la araña o el zombie te atacan, te eliminarán todos los efectos.
   
 - Las pociones de las brujas ahora son de nivel X.
-- Se añaden los siguientes items:
-  - Polvo de Allay:
-    - Se consigue de un Allay al morir quemado.
-    - Se pueden comer y dan Levitación I por 20 segundos.
-    - Se pueden cocinar para conseguir Carbón Vegetal.
-	
-  - Esencia de Allay:
-    - Se consigue por medio de la estantería de pociones con un Polvo de Allay y una Poción rara.
-    - Al consumirlo, te dará Resistencia V por 10 segundos y Levitación III por 20 segundos, pero es más lenta de consumir.
-	
-  - Soul Link:
-    - Este se craftea con 8 Polvos de Allay y un Totem.
-    - Al usarlo, te quitará media vida y permitirá revivir un jugador muerto, con la condición de que si el muere nuevamente, tu también lo harás y también pasará lo mismo si tu mueres.
-    - No se puede volver a usar este item nuevamente si ya fue usado previamente.
 
 # Cambios del Día 9:
 
