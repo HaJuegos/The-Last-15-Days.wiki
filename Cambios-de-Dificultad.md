@@ -101,7 +101,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si el Zorro te roba items, este es persistente en el mundo. Nunca va a despawnear.
 
 - Los Phantoms ya no mueren por daño al fuego o lava, y son mas constantes al atacar.
-- Al minar un mineral de Diamante, pierdes un corazón.
+- Al minar un mineral de Diamante, pierdes dos corazones.
 - Cuando un rayo caiga en un pararrayos, este explotará.
 - Ya no se puede obtener tridentes.
 - Las abejas spawnean naturalmente en el mundo.
@@ -132,7 +132,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	
 - Se añade un nuevo item llamado: "Manzana de Hierro":
   - Se craftea con 8 bloques de hierro y una manzana de oro.
-  - Al comer la manzana, te otorga Resistencia II, Regeneración I y Absorción I por 30 segundos.
+  - Al comer la manzana, te otorga Resistencia III, Regeneración I y Absorción I por 30 segundos.
 
 # Cambios del Día 4:
 
