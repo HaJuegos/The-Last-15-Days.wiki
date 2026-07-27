@@ -108,6 +108,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 3:
 
+- Las Vacas ahora tienen un radio de empuje aleatorio cada 20 segundos.
 - Ya no se puede obtener Bananas.
 - Ahora todos los Ahogados tienen un Tridente y solo atacan a distancia.
 - Las arañas de cueva aparecen de forma natural.
@@ -308,7 +309,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 7:
 
-- Las Vacas son hostiles y tienen un radio de empuje aleatorio cada 20 segundos.
+- Las Vacas son hostiles.
 - Todos estos mobs que son mencionados ahora son hostiles y explotan si estás cerca de ellos:
   - Allay
   - Armadillo
