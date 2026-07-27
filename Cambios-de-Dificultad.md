@@ -108,6 +108,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 3:
 
+- Ya no se puede obtener Bananas.
 - Ahora todos los Ahogados tienen un Tridente y solo atacan a distancia.
 - Las arañas de cueva aparecen de forma natural.
 - Los efectos de estos mobs cambiaron:
@@ -156,8 +157,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las Brujas en una Raid pueden dar invisibilidad a los Illagers.
 - Se añade un nuevo mob secreto:
 	- Garfield:
-		- Añadele una etiqueta con el nombre `Garfield` a un gato.
-		- Buena suerte.
+		- Pon una etiqueta con el nombre `Garfield` a un gato y asi lo podras generar.
+		- Buena suerte, es un mini-boss.
+		- Al morir, dropea variedad de items, pero no siempre seran asi, todo es suerte. (Le afecta el looting para aumentar el drop y las chances de drop)
 
 - Se añaden los nuevos items los cuales son:
   - Polvo de Allay:
@@ -185,7 +187,17 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	
   - Calavera de Invocación:
     - Se craftea con 2 bloques de esmeralda, 3 esmeraldas, 2 ballestas y 1 bloque de diamante.
-    - Se usa con tu tecla de interacción que te dará el efecto de Raid Omen durante 10 segundos y Trial Omen durante 15 minutos, sus niveles son aleatorios, y te quitará un corazón.
+    - Se usa con tu tecla de interacción que te dará el efecto de Raid Omen durante 10 segundos y Trial Omen durante 15 minutos, sus niveles son aleatorios, y te quitará un corazón.}
+	
+  - Lasaña:
+	- Tiene mucha saturacion.
+	- Se puede obtener por medio de la muerte de Garfield, con suerte.
+	- Te da los siguientes efectos:
+		- Absorcion V por 1 minuto.
+		- Prisa Minera V por 1 minuto.
+		- Velocidad III por 1 minuto.
+		- Health Boost III por 1 minuto.
+		- Resistencia II por 1 minuto.
 
 # Cambios del Día 5:
 
@@ -211,6 +223,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Piglins, Blazes y Ghast hacen x5 de daño.
 - Ahora los MagmaCubes pueden volar gracias a una hélice que tienen integrada y solo el grande dropea items.
 - Ya se puede invocar al Wither.
+- Ya no se puede invocar a Garfield.
 - Ahora los Wither pasan a convertirse en "King Wither":
   - Sus cabezas de Wither explotan demasiado.
   - No puedes usar el Mazo o Lanzas contra el.
