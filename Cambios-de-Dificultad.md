@@ -208,7 +208,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Aparece un nuevo mob llamado: "Soul Ghast"
   - Es lo mismo del Ghast.
   - Este solo aparece en el Valle de Soul Sand.
-  - Su explosión es alta, y recibes lentitud IV.
+  - Su explosión es alta, y recibes lentitud IV si te golpea. Este tambien puede romper bloques fuertes, incluyendo la bedrock.
   - Puede dropear un Alma de Fuego.
   - Cuando la bola explote, cambiará los bloques cercanos a soul sand o bloques similares, generando también esqueletos, wither esqueletos o más fuego.
   
@@ -226,7 +226,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Ya se puede invocar al Wither.
 - Ya no se puede invocar a Garfield.
 - Ahora los Wither pasan a convertirse en "King Wither":
-  - Sus cabezas de Wither explotan demasiado.
+  - Sus cabezas de Wither explotan demasiado y pueden romper bloques fuertes, incluido la bedrock.
   - No puedes usar el Mazo o Lanzas contra el.
   - Si te ataca con su dash, te dara Levitacion I por unos segundos.
   - Porta la "Corona Infernal" que tiene las siguientes habilidades que se activarán cada 15 o 20 segundos:
