@@ -126,6 +126,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
 - Los Iron Golemns no dropean hierro.
 - No se puede generar un wither aun.
+- Los Zombies y Esqueletos ahora tienen Armadura de Diamante, con encantamientos muy altos.
 - Los Slimes ahora tienen:
 	- Salto II
 	- Velocidad II
