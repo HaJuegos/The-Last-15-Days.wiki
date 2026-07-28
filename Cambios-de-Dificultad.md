@@ -70,10 +70,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	    - Fuerza V.
 	    - Bad Omen.
 		
-	- Para el jugador `TheShadowcat318` ya viene incluido en el kit inicial, puede tocar entre 1 a 4 unidades.
+	- Para el jugador `ShadowCat8651` ya viene incluido en el kit inicial, puede tocar entre 1 a 4 unidades.
 	- Se puede comer.
 	- Se puede encontrar de forma MUY rara, en los trial chambers. (0.5% de probabilidad)
-	> Nota de Ha Juegos: Este es un item de perdon para TheShadowcat318 por no dejarlo jugar el Wither en un server test jejej.
+	> Nota de Ha Juegos: Este es un item de perdon para ShadowCat8651 por no dejarlo jugar el Wither en un server test jejej.
 
 - Se añade una nueva dimension:
 	- Los Backrooms:
