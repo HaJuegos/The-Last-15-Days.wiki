@@ -80,7 +80,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 		- ¿Sabes el lore de los backrooms? Bueno, entonces no hace falta explicarte mas.
 		- Pueden aparecer entidaes randoms.
 		- Tiene cofres randoms con loot random.
-		- Si pasas mucho tiempo dentro, te dara Fatal Poison.
+		- Si pasas mucho tiempo dentro, te dara Veneno.
+		- Puedes encontrarte con Sacos Misteriosos con encantamientos raros.
 		- Para salir de esta Dimension, solo relogea (Salir y entrar) el mundo.
 
 # Cambios del Día 1:
@@ -121,7 +122,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si te ataca un Magma Cube: Te quema por 30 segundos.
 
 - Los Esqueletos del Wither aparecen en el Overworld, con equipamiento de hierro y espada de diamante Filo V.
-- El daño de las ender pearl aumenta al usarlas.
+- Ahora las Ender Pearls hacen mucho daño al usarlas.
 - Los Zombies pueden convertirse en Husk cuando spawnean
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
 - Los Iron Golemns no dropean hierro.
