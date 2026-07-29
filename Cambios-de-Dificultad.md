@@ -150,7 +150,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Zorros ahora aparecen en las Islas Champiñón
 - Se añade una nueva variante de un Pillager, llamado "Pillager Bombardero":
   - Tiene 50 corazones. (100 de vida)
-  - Puede lanzarte un ítem llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable.
+  - Puede lanzarte un ítem llamado Dinamita. Este puede explotar como una TNT normal, pero lanzable. Este se puede devolver igual que una fireball, ¿le haras parry?
   - Tiene dos fases, una normal donde ataca a distancia y otra a la mitad de vida, donde se lanza hacia los jugadores para explotar.
 
 - En una Raid, los mobs Illager no les afecta las explosiones de los Bombarderos.
