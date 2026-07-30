@@ -216,14 +216,14 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   
 - Ahora los Blaze se convierten en: "Lord Blaze":
   - Son lo mismo que un Blaze.
-  - Sus bolas de fuego explotan, no son tan peligrosas, pero rompen todos los bloques fuertes, incluido bedrock.
+  - Sus bolas de fuego explotan, no son tan peligrosas, pero rompen todos los bloques fuertes, incluido bedrock. Cuidado con recibir varias al mismo tiempo!
   - Pueden generar 4 Blazes normales.
   
 - Ahora aparece una nueva variante de Piglin: "Armorer Piglin":
   - Este cada 25 segundos, activará un evento que hará que en un radio de 20 bloques los Piglins cercanos tengan equipamiento aleatorio. Cambiando su comportamiento.
   - Tienen equipado un "Martillo de Piglin".
  
-- Los Piglins, Blazes y Ghast hacen x5 de daño.
+- Los Piglins, Blazes y Ghast hacen x2 de daño.
 - Ahora los MagmaCubes pueden volar gracias a una hélice que tienen integrada y solo el grande dropea items.
 - Ya se puede invocar al Wither.
 - Ya no se puede invocar a Garfield.
@@ -248,7 +248,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Corona Infernal:
     - Se fabrica con 3 Gemas Infernales, 1 Alma de Fuego y una Corona Infernal Vacía.
     - Mientras lo portes en el inventario, te dará los siguientes efectos:
-      - Fuerza II.
+      - Fuerza II. (solo en el nether)
       - Resistencia II. (solo en el nether)
       - Resistencia al Fuego.
       - No recibes daño de temperaturas.
