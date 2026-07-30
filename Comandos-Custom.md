@@ -56,3 +56,13 @@ Con fines de depuración, permite la eliminación de datos internos de jugadores
 * **Notas adicionales:**
   * Es un formulario; se pedirá dos veces la confirmación en caso de ser un error. Esta acción es permanente.
   * Esto no actualiza el scoreboard visible para todos los jugadores; eso requiere un cambio manual.
+
+---
+
+### `/removelinked`
+Con fines de depuración, permite la eliminación de datos internos de jugadores que se hayan linkeado en el add-on, por si algo sale mal.
+
+* **Sintaxis:** `/removelinked`
+* **Notas adicionales:**
+  * Es un formulario; se pedirá dos veces la confirmación en caso de ser un error. Esta acción es permanente.
+  * Esto no actualiza el scoreboard visible para todos los jugadores; eso requiere un cambio manual.
