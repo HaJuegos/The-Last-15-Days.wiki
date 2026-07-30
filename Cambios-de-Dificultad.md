@@ -292,7 +292,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Endermites y Silverfish ahora tienen los siguientes cambios:
   - No reciben daño por fuego.
   - Hacen 20 corazones de daño. (10 de vida)
-  - Son más rápido.
+  - Son más rápidos y agresivos.
   - Tienen 120 de vida. (60 Corazones)
   
 - Los Hoglins ahora tienen los siguientes cambios:
@@ -300,14 +300,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Tienen Fuerza, Resistencia y Velocidad III.
   - Su rango de daño ha aumentado.
   - No puede recibir daño por proyectiles ni magia.
-  - Si golpean, romperán bloques cercanos.
+  - Si golpean, romperán barcos cercanos.
   - Si mueren, tienen un 15% de probabilidad de dropear un "Colmillo de Hoglin".
     - Viene por defecto con los encantamientos: Daño a Artrópodos, Castigo y Filo V.
 	
 - Aparece un nuevo item llamado: "Colmillo de Hoglin"
   - Hace 10 corazones de daño base.
-  - Tiene la misma durabilidad de una espada de netherite.
-  - Es una espada normal.
+  - Tiene la misma durabilidad de una espada de netherite y es conciderado una espada.
 
 # Cambios del Día 7:
 
@@ -341,7 +340,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Sócrates
 
 - Los Happy Ghast se van a convertir en Soul Ghast, tendrán 10 segundos antes de convertirse en uno.
-- Los Pollos son hostiles, explotan pero tienen un skin diferente.
+- Los Pollos son hostiles, explotan y tienen una skin diferente.
 - Las Ovejas se convierten en "Pollys":
   - Rompen cualquier bloque en su camino.
   - Tienen Velocidad II.
@@ -360,7 +359,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   
 - Los Piglins y Zombie Pigman ahora son hostiles, independientemente de lo que lleven y tienen Hachas de Netherite.
 - Los Piglins Brute dropean Manzanas Encantadas con un 20% de probabilidad. (Les afecta el looting)
-- Los Ahogados tienen armadura completa de diamante y dropean lingotes de oro en vez de cobre.
+- Los Ahogados ahora dropean lingotes de oro en vez de cobre.
 - Todos los tipos de Caballos y Camellos, ahora son Caballos Zombies o Caballos Esqueletos, y Camellos Zombies
 - Los Caballos esqueletos, Caballos Zombies y Camello Zombie tienen los siguientes cambios:
   - Son hostiles
