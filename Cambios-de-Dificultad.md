@@ -283,6 +283,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 6:
 
+- Ahora aparecen naturalmente Wardens en la Deep Dark, con un chance raro.
+- Ahora los Wither Skeletons de Nether tienen el mismo equipamiento del OverWorld.
 - Las abejas dejan de aparecer naturalmente en el mundo.
 - Ya se puede obtener netherite.
 - La netherite es irrompible.
