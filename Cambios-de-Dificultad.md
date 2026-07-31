@@ -298,13 +298,15 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Tienen 120 de vida. (60 Corazones)
   
 - Los Hoglins ahora tienen los siguientes cambios:
+  - Hacen mas daño base.
   - Aparecen con menos frecuencia.
-  - Tienen Fuerza, Resistencia y Velocidad III.
+  - Tienen Fuerza IV, Resistencia y Velocidad III.
   - Su rango de daño ha aumentado.
-  - No puede recibir daño por proyectiles ni magia.
+  - Solo puede recibir daño a melee. Es decir, fuego, explosiones u otras cosas no sirven.
   - Si golpean, romperán barcos cercanos.
-  - Si mueren, tienen un 15% de probabilidad de dropear un "Colmillo de Hoglin".
+  - Si mueren, tienen un 10% de probabilidad de dropear un "Colmillo de Hoglin".
     - Viene por defecto con los encantamientos: Daño a Artrópodos, Castigo y Filo V.
+	- No le afecta el looting para aumenta la chances ni para mejorar su drop.
 	
 - Aparece un nuevo item llamado: "Colmillo de Hoglin"
   - Hace 10 corazones de daño base.
