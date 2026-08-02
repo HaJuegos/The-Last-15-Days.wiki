@@ -401,16 +401,17 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las manzanas encantadas ahora tienen 50% de probabilidad de darte Daño Instantáneo al ser consumido.
 - Las manzanas doradas ahora dan regeneración II por 7 segundos, Resistencia I por 1 minuto, Absorción II por 2 minutos.
 - Los Golems de Hierro ahora tienen Fuerza IV y resistencia I.
-- Si los Golems de Hierro son lastimados, se teletransportan al jugador mas cercano.
+- Si los Golems de Hierro son dañados, se teletransportan al jugador mas cercano en un radio de 100 bloques.
 - Las Arañas de Cueva ahora tiene Fuerza III y Velocidad II. Tienen encima un Zombie Aldeano Bebé y tiene lo siguiente:
   - Armadura de diamante con Protección IV.
   - Si la araña o el zombie te atacan, te eliminarán todos los efectos.
   
 - Las pociones de las brujas ahora son de nivel X.
+- Las Brujas son inmunes a sus mismas pociones.
 
 # Cambios del Día 9:
 
-- Ahora los Cubos de Asufre explotan cada 5 minutos con un poder enorme.
+- Ahora los Cubos de Asufre explotan cada 5 minutos.
 - Los Pandas tienen el mismo empuje de las Vacas.
 - Los Gatos generan Creepers por la noche cada 15 segundos, pero no de forma permanente, estos creepers pueden despawnear abruptamente.
 - Los Phantoms ahora tienen un Esqueleto de wither encima.
