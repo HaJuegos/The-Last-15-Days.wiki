@@ -399,8 +399,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	
 - Los Aldeanos ya son hostiles.
 - Las manzanas encantadas ahora tienen 50% de probabilidad de darte Daño Instantáneo al ser consumido.
-- Las manzanas doradas ahora dan regeneración III por 7 segundos, Resistencia I por 1 minuto, Absorción II por 2 minutos.
+- Las manzanas doradas ahora dan regeneración II por 7 segundos, Resistencia I por 1 minuto, Absorción II por 2 minutos.
 - Los Golems de Hierro ahora tienen Fuerza IV y resistencia I.
+- Si los Golems de Hierro son lastimados, se teletransportan al jugador mas cercano.
 - Las Arañas de Cueva ahora tiene Fuerza III y Velocidad II. Tienen encima un Zombie Aldeano Bebé y tiene lo siguiente:
   - Armadura de diamante con Protección IV.
   - Si la araña o el zombie te atacan, te eliminarán todos los efectos.
