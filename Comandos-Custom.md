@@ -72,7 +72,7 @@ Con fines de depuración, permite la eliminación de datos internos de jugadores
 ### `/changedebuffs`
 Activa o desactiva el sistema de debuffs en el servidor del Día 9.
 
-* **Sintaxis:** `/changedebuffs<newState: boolean>`
+* **Sintaxis:** `/changedebuffs <newState: boolean>`
 * **Notas adicionales:**
   * Por defecto, este sistema siempre esta **activado** en mundos nuevos.
   * El valor que asignes es persistente (se conservará en el mundo hasta que decidas cambiarlo nuevamente mediante este comando).
