@@ -66,3 +66,14 @@ Con fines de depuración, permite la eliminación de datos internos de jugadores
 * **Notas adicionales:**
   * Es un formulario; se pedirá dos veces la confirmación en caso de ser un error. Esta acción es permanente.
   * Esto no actualiza el scoreboard visible para todos los jugadores; eso requiere un cambio manual.
+
+---
+
+### `/changedebuffs`
+Activa o desactiva el sistema de debuffs en el servidor del Día 9.
+
+* **Sintaxis:** `/changedebuffs<newState: boolean>`
+* **Notas adicionales:**
+  * Por defecto, este sistema siempre esta **activado** en mundos nuevos.
+  * El valor que asignes es persistente (se conservará en el mundo hasta que decidas cambiarlo nuevamente mediante este comando).
+  * Aunque desactives la mecánica, el contador de debuffs seguirá aumentando por muerte y, una vez que este vuelva a activarse nuevamente, se agregarán todos los debuffs pendientes. No lo iba a dejar tan fácil, ¿eh?
