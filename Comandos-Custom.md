@@ -70,7 +70,7 @@ Con fines de depuración, permite la eliminación de datos internos de jugadores
 ---
 
 ### `/changedebuffs`
-Activa o desactiva el sistema de debuffs en el servidor del Día 9.
+Con fines de depuración, permite activar o desactivar el sistema de debuffs en el servidor en el Día 9.
 
 * **Sintaxis:** `/changedebuffs <newState: boolean>`
 * **Notas adicionales:**
