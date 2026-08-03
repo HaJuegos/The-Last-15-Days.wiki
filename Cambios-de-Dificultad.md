@@ -442,6 +442,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 10:
 
+- Ahora se puede conseguir Reinforced Deepslate minandolo, este es inmune a todas las explosiones.
 - La mesa de encantamientos ya no se puede usar, ha desaparecido.
 - Ahora los Soul Ghast aparecen en todo el nether.
 - Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estás cerca de ellas, explotarán.
