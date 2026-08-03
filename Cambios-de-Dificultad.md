@@ -20,6 +20,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - El radio de spawn inicial es de 2 bloques.
   - Un contador de vivos y muertos.
 
+- Se añade la mecanica de los "Zombies Siegers" de Java Edition.
 - Cuando un jugador muere, sucede un nuevo evento llamado: "Resquicio Infernal" que consiste en esto:
 - Dará ceguera y náuseas durante 10 segundos a todos los jugadores.
   - Genera un rayo a cualquier jugador aleatorio.
@@ -121,7 +122,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Si te ataca un Slime: Veneno IV durante 30 segundos.
   - Si te ataca un Magma Cube: Te quema por 30 segundos.
 
-- Los Esqueletos del Wither aparecen en el Overworld, con equipamiento de hierro y espada de diamante Filo V.
+- Los Esqueletos del Wither aparecen en el Overworld y en el Nether, con equipamiento de hierro y espada de diamante Filo V.
 - Ahora las Ender Pearls hacen mucho daño al usarlas.
 - Los Zombies pueden convertirse en Husk cuando spawnean
 - Los Esqueletos pueden convertirse en Strays, Boggeds o Parched cuando spawnean
@@ -284,7 +285,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 # Cambios del Día 6:
 
 - Ahora aparecen naturalmente Wardens en la Deep Dark, con un chance raro.
-- Ahora los Wither Skeletons de Nether tienen el mismo equipamiento del OverWorld.
 - Las abejas dejan de aparecer naturalmente en el mundo.
 - Ya se puede obtener netherite.
 - La netherite es irrompible.
