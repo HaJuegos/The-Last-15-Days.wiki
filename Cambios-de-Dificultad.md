@@ -487,13 +487,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Si tienes puesto el Kit completo, tendrás Health Boost III, pero si no, tendrás Veneno Fatal I en el End.
     - Es irrompible.
     - No se puede quemar.
+	- El item NO es inmune a explosiones, ten cuidado!
 	
 - Para obtener la Armadura Cautelosa debes matar los siguientes mobs son las siguientes probabilidades:
-  - Todos los mobs tienen un 50% de probabilidad, les afecta el looting.
-  - Llama.
-  - Endermans.
-  - Piglins Brutos.
-  - Ravagers.
+  - Llama: Con un 10% de probabilidad base. Este aumentara con looting.
+  - Endermans: Con un 5% de probabilidad base. Este aumentara con looting.
+  - Piglins Brutos: Con un 35% de probabilidad base. No le afecta el looting.
+  - Ravagers: Con un 35% de probabilidad base. Este aumentara con looting.
   
 - Se añaden nuevos discos:
   - Silla Remix:
