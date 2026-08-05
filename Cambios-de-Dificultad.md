@@ -445,7 +445,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Ahora se puede conseguir Reinforced Deepslate minandolo, este es inmune a todas las explosiones.
 - La mesa de encantamientos ya no se puede usar, ha desaparecido.
 - Ahora los Soul Ghast aparecen en todo el nether.
-- Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y si estás cerca de ellas, explotarán.
+- Las Llamas ahora son hostiles y sus escupitajos hacen muchísimo daño capaz de matarte de un hit. Tienen Resistencia IV y pueden explotar si reciben daño, rara vez.
 - Los Ravagers tienen Fuerza X, Impulso de Salto I y Resistencia III junto con todo lo anterior. Repelan los proyectiles y rompen todos los bloques a su paso.
 - Los Endermans ya no reciben daño de agua y lava o fuego. Tienen Fuerza V, Resistencia y Velocidad II. Ahora son mobs hostiles y no neutrales.
 - Los Piglins ahora tienen un 15% de probabilidad de ser un Bruto.
