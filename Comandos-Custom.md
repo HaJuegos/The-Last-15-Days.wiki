@@ -87,3 +87,13 @@ Con fines de depuración, permite limpiar uno o todos los debuffs de un jugador 
 * **Notas adicionales:**
   * No tiene comprobación de si tiene o no los debuffs; los eliminará igualmente.
   * Si el jugador se desconecta o no es válido, habrá errores.
+  
+---
+
+### `/reviveply`
+Con fines de depuración, permite revivir a un jugador que haya muerto seleccionándolo en el mundo.
+
+* **Sintaxis:** `/reviveply <targetPlayer: PlayerName>`
+* **Notas adicionales:**
+  * No agregarán un revivir pendiente; es algo manual y elimina su registro del add-on en caso de haber.
+  * Si hay problemas con revivir al jugador porque no lo deja entrar, usar el comando `/autoban false` para que pueda entrar y revivirlo fácilmente.
