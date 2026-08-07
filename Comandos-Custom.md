@@ -77,3 +77,13 @@ Con fines de depuración, permite activar o desactivar el sistema de debuffs en 
   * Por defecto, este sistema siempre esta **activado** en mundos nuevos.
   * El valor que asignes es persistente (se conservará en el mundo hasta que decidas cambiarlo nuevamente mediante este comando).
   * Aunque desactives la mecánica, el contador de debuffs seguirá aumentando por muerte y, una vez que este vuelva a activarse nuevamente, se agregarán todos los debuffs pendientes. No lo iba a dejar tan fácil, ¿eh?
+  
+---
+
+### `/removedebuff`
+Con fines de depuración, permite limpiar uno o todos los debuffs de un jugador en concreto en el Día 9.
+
+* **Sintaxis:** `/removedebuff <targetPlayer: PlayerName>`
+* **Notas adicionales:**
+  * No tiene comprobación de si tiene o no los debuffs; los eliminará igualmente.
+  * Si el jugador se desconecta o no es válido, habrá errores.
