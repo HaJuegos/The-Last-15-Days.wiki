@@ -14,11 +14,13 @@ Activa o desactiva el sistema de baneo automático en el servidor.
 
 ---
 
-### `/hitboxes`
+### `/showhitboxes`
 Altera el estado visible de las hitboxes para un jugador en específico.
 
-* **Sintaxis:** `/hitboxes <player: PlayerName> <state: boolean>`
-
+* **Sintaxis:** `/showhitboxes <player: PlayerName> <state: boolean>`
+* **Notas adicionales:**
+  * Este comando esta disponible sin activar los trucos y esta para todos los jugadores.
+  
 ---
 
 ### `/fastitems`
@@ -97,3 +99,12 @@ Con fines de depuración, permite revivir a un jugador que haya muerto seleccion
 * **Notas adicionales:**
   * No agregarán un revivir pendiente; es algo manual y elimina su registro del add-on en caso de haber.
   * Si hay problemas con revivir al jugador porque no lo deja entrar, usar el comando `/autoban false` para que pueda entrar y revivirlo fácilmente.
+  
+---
+
+### `/tpspectator`
+Comando para teletransportarte a un jugador en modo espectador, sin necesidad de tener operador.
+
+* **Sintaxis:** `/tpspectator <targetPlayer: PlayerName>`
+* **Notas adicionales:**
+  * Este comando no funciona si no estás en espectador. Ya que ese es el propósito del mismo.
