@@ -519,7 +519,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Ahora es posible obtener Pizarra Profunda Reforzada (_Reinforced Deepslate_) al minarla; este bloque es completamente inmune a cualquier tipo de explosión.
 - La mesa de encantamientos ha desaparecido del mundo y ya no puede ser utilizada.
 - Los Soul Ghasts ahora se generan en cualquier bioma del _Nether_.
-- Las llamas se vuelven hostiles. Su escupitajo inflige un daño masivo capaz de matarte de un solo golpe. Poseen Resistencia IV y, en raras ocasiones, pueden explotar al recibir daño.
+- Las llamas se vuelven hostiles. Su escupitajo inflige un daño masivo capaz de matarte de un solo golpe. Poseen Resistencia IV y, en raras ocasiones.
 - Los Ravagers conservan sus mejoras anteriores y además obtienen Fuerza X, Impulso de Salto I y Resistencia III. Ahora repelen los proyectiles y destruyen cualquier bloque a su paso.
 - Los Enderman se vuelven criaturas completamente hostiles. Son inmunes al daño por agua, lava o fuego, y poseen los efectos de Fuerza V, Resistencia y Velocidad II.
 - Los Piglins normales tienen un 15% de probabilidad de generarse como Piglin Brutes.
