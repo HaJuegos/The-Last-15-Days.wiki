@@ -14,10 +14,10 @@ Activa o desactiva el sistema de baneo automático en el servidor.
 
 ---
 
-### `/showhitboxes`
+### `/hitboxes`
 Altera el estado visible de las hitboxes para un jugador en específico.
 
-* **Sintaxis:** `/showhitboxes <state: boolean>`
+* **Sintaxis:** `/hitboxes <state: boolean>`
 * **Notas adicionales:**
   * Este comando esta disponible sin activar los trucos y esta para todos los jugadores.
   
