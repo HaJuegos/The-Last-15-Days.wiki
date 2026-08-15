@@ -108,3 +108,23 @@ Comando para teletransportarte a un jugador en modo espectador, sin necesidad de
 * **Sintaxis:** `/tpspectator <targetPlayer: PlayerName>`
 * **Notas adicionales:**
   * Este comando no funciona si no estás en espectador. Ya que ese es el propósito del mismo.
+  
+---
+
+### `/changeroyerbotfight`
+Comando para habilitar o deshabilitar una característica especial de la pelea de RoyerBot en el Día 11.
+
+* **Sintaxis:** `/changeroyerbotfight <feature: FeatureList> <state: boolean> [mobToChange: EntityType]`
+* **Notas adicionales:**
+  * Las características disponibles para cambiar son las siguientes:
+	- `canMobsSpawnOnCrystal`: Esta característica está activa por defecto; es para permitir el spawneo de mobs o llamas después de romper un cristal.
+	> **Nota:** aunque actives o desactives esta característica, siempre aparece una llama al momento de romperlo por primera vez. 
+	- `canBreakTowersOnCrystal`: Esta característica está activa por defecto; sirve para que una torre se rompa al destruir un cristal.
+	- `canDragonKnockback`: Esta característica está activa por defecto; es para que RoyerBot te pueda empujar de muy lejos cuando ataca a melee.
+	- `canDragonReflectDamage`: Esta característica está activa por defecto; es para que RoyerBot, cuando lo golpees con su probabilidad, te devuelva su daño.
+	- `canSummonLightnings`: Esta característica está activa por defecto; es para mostrar un efecto de rayos por el mapa cuando RoyerBot pasa a segunda fase.
+	- `changeMobSpawnOnCrystal`: Esta característica permite cambiar el mob que va a spawnear cuando un cristal es destruido y si la mecánica está habilitada. Algunas entidades no están permitidas para cambiarse. Requiere el parámetro mobToChange.
+	> **Nota:** por defecto, siempre sera una llama o una trader llama.
+	
+  * Este comando no funciona si no eres operador del mundo.
+  * Se puede usar antes o después de la pelea, con fines de nerfear el dragón o configurarlo a tu gusto.
