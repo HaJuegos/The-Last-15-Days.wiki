@@ -73,7 +73,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - **Alma en pena:**
     - Tiene medio corazón (1 punto de vida).
     - Almacena el inventario completo de los jugadores muertos.
-    - Es inmune a cualquier tipo de daño que no provenga directamente de un jugador.
+    - Es inmune a cualquier tipo de daño que no provenga directamente de un jugador o un Piglin Brute.
     - Se puede atar con una rienda.
     - Tiene la capacidad de volar y flotar.
     - Si se aleja de su sitio de origen, intentará regresar a la posición exacta donde fue generada.
@@ -287,6 +287,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Al morir, tiene un 50% de probabilidad base de soltar un "Alma de Fuego" (aumenta hasta un 80% con encantamientos de Botín/Looting).
 - Los Blazes evolucionan a la variante **Lord Blaze**:
   - Conservan la base de un Blaze normal.
+  - Tiene 50 corazones (100 puntos de vida).
   - Alternan entre combate cuerpo a cuerpo (rango de 2 bloques) y a distancia (rango de 3 bloques).
   - Su ataque cuerpo a cuerpo inflige 6 corazones de daño (12 puntos de vida).
   - Sus bolas de fuego provocan explosiones en un radio de 4 bloques, capaces de destruir cualquier bloque, incluyendo la _bedrock_. (Recibir impactos múltiples es extremadamente peligroso).
@@ -310,6 +311,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Se habilita la invocación del Wither.
 - Ya no es posible invocar a Garfield.
 - El Wither evoluciona a la variante **King Wither**:
+  - Tiene 425 corazones (850 puntos de vida).
   - Los proyectiles de sus cabezas causan explosiones masivas que pueden destruir la _bedrock_.
   - Es inmune al daño de Mazos y Lanzas.
   - Su ataque de embestida aplica Levitación I.
@@ -525,22 +527,33 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Piglins normales tienen un 15% de probabilidad de generarse como Piglin Brutes.
 - Los Piglin Brutes reciben un rediseño importante con las siguientes habilidades:
   - Tienen la capacidad de usar Perlas Viscosas.
-  - Pueden consumir alimentos o pociones para regenerar su salud.
   - Se generan equipados con una armadura completa de netherite con encantamientos aleatorios de alto nivel.
   - Disponen de un arsenal variado para ataques cuerpo a cuerpo (con encantamientos de alto nivel):
-    - Hacha de netherite (50% de probabilidad).
-    - Martillo de Piglin (50% de probabilidad).
-    - Colmillo de Hoglin (50% de probabilidad).
-    - Tridente o lanza de netherite (10% de probabilidad).
+    - Hacha de netherita (50% de probabilidad).
+    - Martillo de piglin (50% de probabilidad).
+    - Colmillo de hoglin (50% de probabilidad).
+    - Lanza de netherita (10% de probabilidad).
     - Mazo con el encantamiento Ráfaga de Viento (_Wind Burst_) I (50% de probabilidad).
-  - Pueden atacar a distancia con un arco, disparando flechas con los siguientes efectos: Lentitud, Náuseas, Veneno, Wither, Infestación o Daño Instantáneo II.
+	
+  - Pueden ser montados por Piglins Bebes.
+  - Pueden atacar a distancia con un arco, disparando flechas con los siguientes efectos: Lentitud, náuseas, veneno, wither, infestación o daño instantáneo II.
   - Tienen la capacidad de romper bloques para alcanzarte si te quedas inmóvil o te escondes bajo tierra.
   - Son completamente inmunes a todo el daño, **excepto** al provocado por explosiones.
   - Tienen 175 corazones (350 puntos de vida).
-  - Puede hacer ataques criticos como el jugador.
-  - Hace 12.5 corazones de daño no critico. (25 puntos de vida)
-  - Hace 15 corazones de daño critico. (30 puntos de vida)
-  - Tienen probabilidad de generarse portando un Tótem de la Inmortalidad.
+  - Puede hacer ataques críticos como el jugador.
+  - Hace 12.5 corazones de daño no crítico. (25 puntos de vida)
+  - Hace 15 corazones de daño crítico. (30 puntos de vida)
+  - Tienen probabilidad de generarse portando un tótem de la Inmortalidad.
+  - Su cooldown de ataque a melee es de 0.75 segundos.
+  - Una vez tenga 37.5 corazones (75 puntos de vida), este empezará a correr y regenerarse con varios ítems y pociones. Y cuando vuelva a tener 50 corazones (100 puntos de vida), volverá a atacar.
+  - Son hostiles con todos los mobs, incluida el alma en pena. Pero ignora mobs imposibles de matar.
+  - Puede robar ítems tirados en el suelo.
+  - Reflejan todo tipo de proyectiles.
+  - Puede escalar bloques si lo ve necesario.
+  - Puede abrir y cerrar, o romper puertas si ve necesario.
+  - Ataca a huevos de tortuga, saltando sobre ellos.
+  - Suelta 20 puntos de experiencia al morir.
+  
 - Los efectos otorgados por las Manzanas de Hierro se actualizan:
   - Health Boost V durante 30 segundos.
   - Salud Instantánea I durante 1 segundo.
