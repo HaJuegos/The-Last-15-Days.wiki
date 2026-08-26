@@ -388,7 +388,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Inflige 5 corazones de daño base (10 puntos de vida).
     - Posee 2032 puntos de durabilidad.
     - Admite los mismos encantamientos que una espada (el coste base en la mesa de encantamientos es de 20 niveles).
-    - Es inmune al fuego y a la lava, pero **no** es inmune a las explosiones.
     - El juego lo clasifica técnicamente como una espada de netherite.
     - Se puede reparar en un yunque usando otro colmillo o mediante el encantamiento Reparación (_Mending_).
 
@@ -525,7 +524,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los Ravagers conservan sus mejoras anteriores y además obtienen Fuerza X, Impulso de Salto I y Resistencia III. Ahora repelen los proyectiles y destruyen cualquier bloque a su paso.
 - Los Enderman se vuelven criaturas completamente hostiles. Son inmunes al daño por agua, lava o fuego, y poseen los efectos de Fuerza V, Resistencia y Velocidad II.
 - Los Piglins normales tienen un 15% de probabilidad de generarse como Piglin Brutes.
+- Los Piglins Brutes ahora tienen su variante bebe con un 5% de probabilidad de aparecer. Si se montan en cualquier mob, este no es hostil.
 - Los Piglin Brutes reciben un rediseño importante con las siguientes habilidades:
+  - Puede ser montado hasta maximo 5 bebes Piglins.
   - Tienen la capacidad de usar Perlas Viscosas.
   - Se generan equipados con una armadura completa de netherite con encantamientos aleatorios de alto nivel.
   - Disponen de un arsenal variado para ataques cuerpo a cuerpo (con encantamientos de alto nivel):
@@ -590,6 +591,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Al usar una caña de pescar, existe un 50% de probabilidad de generar una cabra en tu posición.
 - Ya no es posible obtener nuevas piezas de la Armadura Cautelosa.
 - El acceso a las islas exteriores del _End_ está bloqueado permanentemente (tanto antes como después de derrotar al dragón).
+- El centro de la isla principal (0, 0) no se puede construir o poner bloques.
 - Se añade una nueva estructura exclusiva en el _End_:
   - **La Casa de la Enfermera:**
     - Contiene un cofre con botín de alto valor.
