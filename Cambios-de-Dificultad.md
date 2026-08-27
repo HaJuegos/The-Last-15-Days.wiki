@@ -382,7 +382,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Atacan cada 1.1 segundos.
   - Solo pueden recibir daño cuerpo a cuerpo; son completamente inmunes al fuego, las explosiones y otras fuentes de daño.
   - Al golpear a una entidad, destruirán cualquier bote o vagoneta cercano en un radio de 10 bloques.
-  - Al morir, tienen un 10% de probabilidad de soltar un Colmillo de Hoglin. Este objeto incluye por defecto los encantamientos: Perdición de los Artrópodos, Castigo y Filo V.
+  - Al morir, tienen un 25% de probabilidad de soltar un Colmillo de Hoglin. Este objeto incluye por defecto los encantamientos: Perdición de los Artrópodos, Castigo y Filo V.
 - Se añade un nuevo objeto:
   - **Colmillo de Hoglin:**
     - Inflige 5 corazones de daño base (10 puntos de vida).
@@ -390,6 +390,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Admite los mismos encantamientos que una espada (el coste base en la mesa de encantamientos es de 20 niveles).
     - El juego lo clasifica técnicamente como una espada de netherite.
     - Se puede reparar en un yunque usando otro colmillo o mediante el encantamiento Reparación (_Mending_).
+    - Inmune al fuego, pero vulnerable a las explosiones.
 
 # Cambios del Día 7:
 
