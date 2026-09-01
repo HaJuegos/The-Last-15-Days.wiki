@@ -209,6 +209,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las patrullas naturales tienen un 40% de probabilidad de incluir Pillager Bombers.
 - Al morir, los Pillager Bombers pueden sueltar el item "Dinamita Apagada".
 - Las brujas en las raids pueden otorgar invisibilidad a sus aliados illagers.
+- Ahora puedes activar el efecto de "glowing" a los mobs de las raids con una campana.
+	- Este tiene cooldown de uso por 24 segundos por jugador.
+	
 - Se añaden nuevas criaturas:
   - **Pillager Bomber:**
     - Tiene 50 corazones (100 puntos de vida).
