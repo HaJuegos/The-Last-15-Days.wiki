@@ -48,6 +48,7 @@ Permite revisar la semilla del mundo.
 * **Sintaxis:** `/seed`
 * **Notas adicionales:**
   * No existía en vanilla, así que lo hice.
+  * Necesitas permisos de administrador para usarlo.
   
 ---
 
@@ -128,3 +129,12 @@ Comando para habilitar o deshabilitar una característica especial de la pelea d
 	
   * Este comando no funciona si no eres operador del mundo.
   * Se puede usar antes o después de la pelea, con fines de nerfear el dragón o configurarlo a tu gusto.
+  
+---
+
+### `/statistics`
+Comando para saber las estadísticas del add-on, principalmente para ver qué tanto llevas completado. ¿Lograrás hacer el 100% del add-on?
+
+* **Sintaxis:** `/statistics`
+* **Notas adicionales:**
+  * Este comando esta disponible sin activar los trucos y esta para todos los jugadores.
