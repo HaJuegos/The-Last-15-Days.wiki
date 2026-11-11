@@ -148,6 +148,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Se bloquea la exploración y la construcción en un radio de 5000x5000 (en las coordenadas X y Z) y a una altura máxima de la capa 120. Esto aplica a todas las dimensiones.
 - Los peces globo ahora aparecen en cualquier cuerpo de agua.
 - Las cabras, abejas, osos polares y ocelotes se vuelven hostiles.
+- Las cabras ahora te lanzan mas lejos y mas alto al golpearte correctamente.
 - Se añade la mecánica de "Daño por temperatura":
   - Si permaneces más de 5 minutos en un bioma cálido o frío, comenzarás a recibir daño constante hasta que salgas de dicho bioma.
 
