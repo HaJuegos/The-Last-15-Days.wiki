@@ -21,6 +21,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Se muestran las coordenadas, los días de juego y las etiquetas de los objetos en todo momento.
   - El radio de aparición inicial es de 2 bloques.
   - Se añade un contador en pantalla de jugadores vivos y muertos.
+  - Se activa el locator bar por defecto para todos.
 
 - Se añade la mecánica de los "Asedios de Zombis" (_Zombie Sieges_) de Java Edition.
 
@@ -35,7 +36,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Se añade una nueva mecánica llamada "Objetos Rápidos" (_Fast Items_):
   - Esta mecánica permite, mediante la tecla de interacción, el intercambio rápido y conciso de los objetos permitidos en la mano secundaria.
   - La configuración de esta mecánica se puede modificar usando el comando `/fastitems` (requiere permisos de administrador).
-    > **Nota:** Para más información sobre los comandos personalizados, [revisa la página correspondiente](https://github.com/HaJuegos/The-Last-15-Days/wiki/Comandos-Custom).
+	> **Nota:** Esta mecanica se va a elimina a futuro en la version de Minecraft 26.70+. Debido a que esta mecanica ya es interna del juego.
 
 - Se implementa un "Kit Inicial", el cual se entrega la primera vez que entras al mundo y otorga los siguientes objetos:
   - 1 Tótem de la Inmortalidad.
@@ -59,7 +60,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - Se añade un nuevo NPC inicial en el mundo:
   - **RoyerBot:**
-    - Tiene medio corazón de vida y no puede recibir daño en modo supervivencia.
+    - No puede recibir daño en modo supervivencia.
     - Es pacífico.
     - Todos los días te dará un regalo y tendrá una conversación nueva.
     - Solo existe uno en el mundo; si muere, no volverá a aparecer.
@@ -68,7 +69,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Se añade una nueva variante de gato:
   - **Miembro de la comunidad:**
     - Es un rediseño creado por @ShedowElFurro. Se obtiene renombrando a un gato como `miembro de la comunidad`.
-      > **Nota:** Al renombrar un gato domesticado con este nombre, puede aparecer de color rojo por defecto. Este es un error conocido; para solucionarlo, aplícale un tinte.
+	
 - Se añade una nueva criatura:
   - **Alma en pena:**
     - Tiene medio corazón (1 punto de vida).
@@ -119,7 +120,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - Se añade una nueva dimensión:
   - **Los Backrooms:**
-    - La generación de esta dimensión no es infinita, pero es procedimental y aleatoria según la semilla del mundo, con un límite máximo de 200 bloques de distancia en un área cúbica de generación.
+    - La generación de esta dimensión no es infinita, pero es procedural y aleatoria según la semilla del mundo, con un límite máximo de 200 bloques de distancia en un área cúbica de generación.
     - Solo es posible ingresar a esta dimensión de forma aleatoria al entrar al mundo (0.5% de probabilidad).
     - Una vez dentro, ocurrirá lo siguiente:
       - Se generarán criaturas de forma constante y aleatoria a tu alrededor.
@@ -210,7 +211,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Al morir, los Pillager Bombers pueden sueltar el item "Dinamita Apagada".
 - Las brujas en las raids pueden otorgar invisibilidad a sus aliados illagers.
 - Ahora puedes activar el efecto de "glowing" a los mobs de las raids con una campana.
-	- Este tiene cooldown de uso por 24 segundos por jugador.
+	- Este tiene cooldown de uso por 10 segundos por jugador.
 	
 - Se añaden nuevas criaturas:
   - **Pillager Bomber:**
@@ -483,7 +484,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las manzanas doradas ahora dan regeneración II por 7 segundos, resistencia I por 1 minuto, absorción II por 2 minutos.
 - Los golems de hierro ahora tienen Fuerza IV y Resistencia I.
 - Si los golems de hierro son dañados, se teletransportan al jugador más cercano en un radio de 100 bloques.
-- Las Arañas de Cueva ahora tienen Fuerza III y Velocidad II. Tienen encima un zombi aldeano bebé y tiene lo siguiente:
+- Las Arañas de Cueva ahora tienen Fuerza III y Velocidad II. Tienen encima un zombi bebé, y tambien lo siguiente:
   - Armadura de diamante con Protección IV.
   - Si la araña o el zombie te atacan, te eliminarán todos los efectos.
 - Las pociones de las brujas ahora son de nivel X.
