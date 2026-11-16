@@ -93,6 +93,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
       - Estocada V
       - Propulsión Acuática V
       - Caída de Pluma V
+	  
     - Solo se puede encontrar en:
       - Trial Chambers: En generadores (4.17% de probabilidad).
       - Pescando: 0.69% de probabilidad base (afectado por el encantamiento Suerte Marina, aumentando hasta un 11.34% dependiendo del nivel).
@@ -183,8 +184,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - Los esqueletos del Wither aparecen en el _Overworld_ y en el _Nether_, equipados con armadura de hierro y una espada de diamante con Filo V.
 - Las perlas de Ender ahora causan daño al usarse (drenarán el 50% de tu salud actual).
-- Los zombis tienen probabilidad de transformarse en _husks_ al aparecer.
-- Los esqueletos tienen probabilidad de transformarse en _strays_, _boggeds_ o _parched_ al aparecer.
+- Los zombis tienen un 15% de probabilidad de transformarse en _husks_ al aparecer.
+- Los esqueletos tienen un 15% de probabilidad de transformarse en _strays_, _boggeds_ o _parched_ al aparecer.
 - Los gólems de hierro ya no sueltan lingotes de hierro al morir.
 - Todavía no es posible invocar al Wither.
 - Los zombis y esqueletos se generan con armadura de diamante y encantamientos de alto nivel.
