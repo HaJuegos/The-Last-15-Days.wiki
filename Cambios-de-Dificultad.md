@@ -170,7 +170,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 # Cambios del Día 3:
 
-- Las vacas ahora aplican un empuje aleatorio a su alrededor cada 20 segundos.
+- Las vacas y champivaca ahora aplican un empuje potente aleatorio a su alrededor cada 20 segundos.
 - Ya no es posible obtener bananos.
 - Todos los ahogados portan un tridente y atacan exclusivamente a distancia.
 - Las arañas de cueva comienzan a generarse de forma natural.
@@ -198,7 +198,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 # Cambios del Día 4:
 
 - Los Ravagers obtienen Velocidad II y Fuerza II.
-- Las brujas son invisibles y pueden teletransportarse (similar a los Enderman, pero con mayor frecuencia). Ahora aparecen en las islas de champiñones. (Las brujas de las raids no tienen la habilidad de teletransportarse).
+- Las brujas son invisibles y pueden teletransportarse (similar a los Enderman, pero con mayor frecuencia) y ahora aparecen en las islas de champiñones. (Las brujas de las raids no tienen la habilidad de teletransportarse).
 - Los Evokers reciben mejoras:
   - Tienen Resistencia II.
   - Pueden invocar esqueletos del Wither similar a los Vexes.
@@ -216,6 +216,15 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 	- Este tiene cooldown de uso por 10 segundos por jugador.
 	
 - Se añaden nuevas criaturas:
+  - **Ilusionista:**
+    - Tiene 25 corazones (32 puntos de vida).
+	- Tiene dos fases por jugador:
+		- Si no tienes ceguera, te lo va a dar por medio de magia y si estás en rango.
+		- Si tienes ceguera, empezará su ataque falso, donde genera 4 Ilusionistas falsos que te atacarán entre sí con flechas. Y el original se pondrá invisible, hasta que termine el efecto o salgas de radio.
+		
+	- Al morir, dropea 1 Tótem de la inmortalidad.
+	- Tiene un 20% de probabilidad de aparecer en una raid cuando un evocador spawnea en una raid.
+  
   - **Pillager Bomber:**
     - Tiene 50 corazones (100 puntos de vida).
     - Lanza un objeto llamado "Dinamita", que funciona como una TNT arrojadiza. Este proyectil puede ser devuelto con un golpe (_parry_), similar a una bola de fuego.
@@ -236,6 +245,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Su ataque cuerpo a cuerpo inflige 7 corazones (14 puntos de daño).
     - Cada 10 segundos, invoca aleatoriamente a uno de los siguientes grupos de entidades (cerca de él o del jugador):
       - 4 TNTs, 4 Zorros, 4 Abejas, 4 Boggeds, 4 Esqueletos del Wither, 4 Brujas, 4 Saqueadores, 2 Pillager Bomber, 2 Ravagers, 4 Creepers, 4 Vindicadores, 4 Zombis, 4 Arañas de Cueva o 4 Guardianes Ancianos.
+	  
     - Cada 10 segundos, genera una explosión a su alrededor (radio de 4 bloques) capaz de destruir bloques bajo el agua.
     - Ataca de forma activa (con multitrack) a jugadores, gólems de hierro o nieve, gallinas, conejos y tortugas bebé. Su rango de detección máximo es de 300 bloques.
     - Al morir, puede soltar uno o varios de los siguientes objetos (las cantidades aumentan con el nivel del encantamiento Botín/_Looting_):
@@ -262,7 +272,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - **Dinamita:**
     - Se obtiene derrotando a los Pillager Bomber.
     - Se obtiene en su estado "apagado". Para activarla, debe colocarse en el suelo y encenderse con un mechero. Si se rompe estando encendida, se obtiene la versión arrojadiza del objeto.
-
   - **Calavera de Piedra:**
     - Se fabrica con 2 bloques de piedra lisa, 3 de piedra normal y 3 de roca (_cobblestone_).
     - Es un componente necesario para crear la "Calavera de Invocación".
