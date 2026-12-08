@@ -315,7 +315,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Pelea exclusivamente cuerpo a cuerpo y alerta a todos los Piglins cercanos al detectar a un enemigo.
   - Ataca a jugadores, Withers, esqueletos del Wither, gólems de nieve y gólems de hierro.
   - Siempre empuña un "Martillo de Piglin".
-  - Cada 25 segundos, activa una habilidad que equipa armaduras aleatorias a todos los Piglins en un radio de 20 bloques, modificando su comportamiento. Esta habilidad no lo afecta a él.
+  - Cada 20 segundos, activa una habilidad que equipa armaduras aleatorias a todos los Piglins en un radio de 20 bloques, modificando su comportamiento. Esta habilidad no lo afecta a él.
   - Se convierte en un Piglin Zombificado si viaja al _Overworld_.
   - Al morir, soltará lo siguiente:
     - Gema Infernal de Piglin (1 garantizada): 30% de probabilidad de botín base (hasta 60% con Botín/Looting).
@@ -389,6 +389,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Su ataque inflige 10 corazones de daño (20 puntos de vida).
   - Son mucho más rápidos y agresivos.
   - Tienen 60 corazones (120 puntos de vida).
+  
 - Los Hoglins reciben los siguientes cambios:
   - Su ataque inflige entre 4.2 y 7.5 corazones de daño (de 9 a 15 puntos de vida).
   - Su frecuencia de aparición disminuye.
@@ -396,8 +397,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Su radio de ataque se ha incrementado a 3 bloques.
   - Atacan cada 1.1 segundos.
   - Solo pueden recibir daño cuerpo a cuerpo; son completamente inmunes al fuego, las explosiones y otras fuentes de daño.
+	- Debido a esto, ahora pueden ir por la lava.
+	- Cualquier proyectil se refleja en el, debido a esto.
+	
+  - Tiene 25 corazones. (50 puntos de vida)
   - Al golpear a una entidad, destruirán cualquier bote o vagoneta cercano en un radio de 10 bloques.
   - Al morir, tienen un 25% de probabilidad de soltar un Colmillo de Hoglin. Este objeto incluye por defecto los encantamientos: Perdición de los Artrópodos, Castigo y Filo V.
+  
 - Se añade un nuevo objeto:
   - **Colmillo de Hoglin:**
     - Inflige 5 corazones de daño base (10 puntos de vida).
