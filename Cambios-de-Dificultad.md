@@ -417,7 +417,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 
 - Las vacas se vuelven hostiles.
 - Las siguientes criaturas ahora son hostiles y explotarán si te acercas demasiado a ellas:
-  - Allay 
+  - Allay
   - Armadillo
   - Ajolote
   - Murciélago
