@@ -181,10 +181,11 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Bogged: Veneno IV.
   - Slime: Veneno IV.
   - Cubo de magma: Fuego.
+  - Frostbite: Deja nieve por donde vaya y Congelamiento IV por 10 minutos.
 
 - Los esqueletos del Wither aparecen en el _Overworld_ y en el _Nether_, equipados con armadura de hierro y una espada de diamante con Filo V.
 - Las perlas de Ender ahora causan daño al usarse (drenarán el 50% de tu salud actual).
-- Los zombis tienen un 15% de probabilidad de transformarse en _husks_ al aparecer.
+- Los zombis tienen un 15% de probabilidad de transformarse en _husks_ o _frostbite_ al aparecer.
 - Los esqueletos tienen un 15% de probabilidad de transformarse en _strays_, _boggeds_ o _parched_ al aparecer.
 - Los gólems de hierro ya no sueltan lingotes de hierro al morir.
 - Todavía no es posible invocar al Wither.
