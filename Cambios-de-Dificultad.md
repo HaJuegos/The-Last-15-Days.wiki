@@ -33,11 +33,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - En la posición del jugador muerto aparecerá una criatura llamada "Alma en pena", la cual contendrá todos los objetos del jugador fallecido.
 
 - Para pasar la noche, en lugar de requerir que todos duerman a la vez, se necesita solo un jugador. Sin embargo, la transición al día no será instantánea, sino progresiva. Esto no saltará las tormentas.
-- Se añade una nueva mecánica llamada "Objetos Rápidos" (_Fast Items_):
-  - Esta mecánica permite, mediante la tecla de interacción, el intercambio rápido y conciso de los objetos permitidos en la mano secundaria.
-  - La configuración de esta mecánica se puede modificar usando el comando `/fastitems` (requiere permisos de administrador).
-	> **Nota:** Esta mecanica se va a elimina a futuro en la version de Minecraft 26.70+. Debido a que esta mecanica ya es interna del juego.
-
 - Se implementa un "Kit Inicial", el cual se entrega la primera vez que entras al mundo y otorga los siguientes objetos:
   - 1 Tótem de la Inmortalidad.
   - 15 Zanahorias doradas.
