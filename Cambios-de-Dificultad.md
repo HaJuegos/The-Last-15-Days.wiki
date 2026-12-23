@@ -625,10 +625,12 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - En su interior se encuentra el NPC **Enfermera Brillante**:
       - Si le entregas 1 diamante, te otorgará Regeneración V, Resistencia IV y Fuerza IV durante 5 minutos.
       - Este intercambio tiene un cooldown de 5 segundos entre usos; no se puede enviar _spam_ al NPC.
+	  
 - El Dragón del Ender sufre una mutación masiva y es reemplazado por el jefe **RoyerBot**, el cual recibe los siguientes cambios:
   - Tiene 1750 corazones (3500 puntos de vida).
   - Es vulnerable al encantamiento Perdición de los Artrópodos.
   - Al recibir ataques cuerpo a cuerpo, existe la probabilidad de reflejar el daño directamente al jugador (efecto de espinas).
+  - Al romper un cristal, rompera el pilar entero de obsidiana. Sin embargo, habrá consecuencias, ya que a partir de ese momento, ahora aparecerán llamas constantemente donde previamente estaba el pilar. Convirtiéndolo en un generador infinito de llamas durante toda la pelea. Estas llamas estarán colgando de los pilares y su tiempo de disparo es de 4 segundos.
   - **Fase 1 (Proyectiles normales):** Al impactar, los proyectiles del dragón ahora pueden generar:
     - Nube persistente de daño morada estándar.
     - Un efecto de Náuseas sobre el jugador.
