@@ -128,3 +128,11 @@ Comando para saber las estadísticas del add-on, principalmente para ver qué ta
 * **Sintaxis:** `/statistics`
 * **Notas adicionales:**
   * Este comando esta disponible sin activar los trucos y esta para todos los jugadores.
+
+### `/summonfakeplys`
+Comando que genera jugadores falsos con razones de testeos de los mismos, totalmente personalizables. Siempre será 1 y con el nombre "FakePly" y siempre estará en modo survival.
+
+* **Sintaxis:** `/summonfakeplys (opcional)<cantidad a generar> (opcional)<nombre del jugador falso>`
+* **Notas adicionales:**
+  * Este comando está disponible solo con los trucos activos y está para el owner del mundo.
+  * Este comando principalmente se diseñó para depuración; no es recomendable usarse en partidas reales.
