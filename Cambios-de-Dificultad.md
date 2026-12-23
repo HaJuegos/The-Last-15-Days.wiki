@@ -668,7 +668,6 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - La velocidad de disparo de los Shulkers se ha incrementado.
 - Si un Vex logra golpearte mientras te encuentras en la dimensión del _End_, te aplicará Lentitud X durante 1 minuto.
 - Los Allays que se encuentren en la dimensión del _End_ poseerán invisibilidad permanente y robarán los objetos que estén tirados en el suelo.
-- Los Shulkers ahora tienen un 50% de probabilidad de soltar su Shulker Shell al morir.
 - Los gólems de nieve ahora se generan de forma natural en el _End_ y presentan los siguientes cambios:
   - Son completamente hostiles hacia los jugadores.
   - Si una de sus bolas de nieve te impacta, sufrirás una gran cantidad de daño y serás teletransportado forzosamente a la posición del gólem.
