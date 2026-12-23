@@ -349,8 +349,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - **Corona Infernal:**
     - Se fabrica con 3 Gemas Infernales, 1 Alma de Fuego y 1 Corona Infernal Vacía.
     - Llevarla en el inventario otorga pasivamente:
-      - Fuerza II (Solo activo en el _Nether_).
-      - Resistencia II (Solo activo en el _Nether_).
+      - Fuerza II (Solo activo en el _Nether_ y _End_).
+      - Resistencia II (Solo activo en el _Nether_ y _End_).
       - Resistencia al Fuego.
       - Inmunidad total al daño por temperatura.
     - No se destruye con el fuego o la lava, pero **sí** puede ser destruida por explosiones.
@@ -483,6 +483,8 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
     - Si explota, deja una nube de daño constante que te quitará 4 corazones por tick en un radio de 12 bloques.
     - Los bloques rotos serán reemplazados por un "charco de ácido":
       - Si pasas por encima, tendrás Veneno Fatal IV permanente.
+	  - Iran consumiendo los bloques por donde vayan hasta extingirse.
+	  
   - Creeper Obsidiana:
     - Si explota, genera un cubo de obsidiana que rompe todo a su paso.
   - Creeper Debuff:
@@ -505,6 +507,7 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Las Arañas de Cueva ahora tienen Fuerza III y Velocidad II. Tienen encima un zombi bebé, y tambien lo siguiente:
   - Armadura de diamante con Protección IV.
   - Si la araña o el zombie te atacan, te eliminarán todos los efectos.
+  
 - Las pociones de las brujas ahora son de nivel X.
 - Las brujas son inmunes a sus mismas pociones.
 
@@ -514,13 +517,13 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Los pandas aplican el mismo nivel de empuje en sus ataques que las vacas.
 - Los gatos generan Creepers durante la noche cada 15 segundos. Sin embargo, esto no es permanente, ya que estos Creepers pueden desaparecer abruptamente.
 - Los Phantoms ahora aparecen siendo montados por un esqueleto del Wither.
-- Las abejas aparecerán siendo montadas por un esqueleto normal o por un Stray.
+- Las abejas aparecerán siendo montadas por un esqueleto.
 - Los esqueletos del Wither ahora pueden lanzar cabezas de Wither.
-- Los esqueletos y los Strays ahora pueden lanzar bolas de fuego.
+- Los esqueletos ahora pueden lanzar bolas de fuego.
 - Los zombis ahora están equipados con hachas de diamante con el encantamiento Filo X. Si logran golpearte, desordenarán tu inventario de forma aleatoria.
 - Los Piglins y los Armorer Piglins tienen un 1% de probabilidad de generarse como Piglin Brutes.
 - Los Vexes invocados por un Evoker, en lugar de morir al expirar su tiempo o desaparecer, se transformarán en Allays.
-- Los esqueletos y Strays tienen un 10% de probabilidad de soltar un arco con Poder XII al morir.
+- Los esqueletos tienen un 10% de probabilidad de soltar un arco con Poder XII al morir.
 - Se introduce una nueva mecánica: al morir un jugador, se activa el evento de penalización **Las Marcas del Abismo**.
   - Estos efectos duran 10 minutos, son acumulables y afectarán al jugador incluso si se desconecta del servidor.
   - Las mecánicas de las marcas son las siguientes:
@@ -543,9 +546,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - Ahora es posible obtener Pizarra Profunda Reforzada (_Reinforced Deepslate_) al minarla; este bloque es completamente inmune a cualquier tipo de explosión.
 - La mesa de encantamientos ha desaparecido del mundo y ya no puede ser utilizada.
 - Los Soul Ghasts ahora se generan en cualquier bioma del _Nether_.
-- Las llamas se vuelven hostiles. Su escupitajo inflige un daño masivo capaz de matarte de un solo golpe. Poseen Resistencia IV y, en raras ocasiones.
+- Las llamas se vuelven hostiles. Su escupitajo inflige un daño masivo capaz de matarte de un solo golpe. Poseen Resistencia IV.
 - Los Ravagers conservan sus mejoras anteriores y además obtienen Fuerza X, Impulso de Salto I y Resistencia III. Ahora repelen los proyectiles y destruyen cualquier bloque a su paso.
-- Los Enderman se vuelven criaturas completamente hostiles. Son inmunes al daño por agua, lava o fuego, y poseen los efectos de Fuerza V, Resistencia y Velocidad II.
+- Los Enderman se vuelven criaturas completamente hostiles. Son inmunes al daño por agua, lava o fuego, y poseen los efectos de Fuerza V, Resistencia y Velocidad II. Y ya no pueden ser detenidos por barcos. Y son maniacos y pueden poner y quitar cualquier bloque cada 1 segundo.
 - Los Piglins normales tienen un 15% de probabilidad de generarse como Piglin Brutes.
 - Los Piglins Brutes ahora tienen su variante bebe con un 5% de probabilidad de aparecer. Si se montan en cualquier mob, este no es hostil.
 - Los Piglin Brutes reciben un rediseño importante con las siguientes habilidades:
@@ -586,10 +589,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
 - La receta de fabricación de las Manzanas de Hierro ha sido eliminada.
 - Se añade un nuevo conjunto de protección: **Armadura Cautelosa**
   - **Casco:** Evita que los Enderman te ataquen.
-  - **Pechera:** Otorga Resistencia II e incrementa la resistencia al empuje. No llevarla equipada aplica el efecto de Debilidad II al jugador.
+  - **Pechera:** Otorga Resistencia IV e incrementa la resistencia al empuje. No llevarla equipada aplica el efecto de Debilidad II al jugador.
   - **Pantalones:** Otorgan Prisa Minera III. No llevarlos equipados aplica el efecto de Fatiga Minera I.
   - **Botas:** Otorgan Velocidad II. No llevarlas equipadas aplica el efecto de Lentitud II.
-  - **Conjunto completo (Kit):** Si llevas toda la armadura puesta, obtienes Health Boost III. De lo contrario, si te encuentras en la dimensión del _End_ sin el conjunto completo, sufrirás Veneno Fatal I.
+  - **Conjunto completo (Kit):** Si llevas toda la armadura puesta, obtienes Health Boost X. De lo contrario, si te encuentras en la dimensión del _End_ sin el conjunto completo, sufrirás Veneno Fatal I.
   - Toda la armadura es totalmente irrompible e inmune al fuego y a la lava.
   - **¡Atención!** Ninguna pieza de este conjunto es inmune a las explosiones.
 - Para obtener piezas de la Armadura Cautelosa, debes derrotar a las siguientes criaturas (probabilidades por pieza):
@@ -623,10 +626,9 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
       - Si le entregas 1 diamante, te otorgará Regeneración V, Resistencia IV y Fuerza IV durante 5 minutos.
       - Este intercambio tiene un cooldown de 5 segundos entre usos; no se puede enviar _spam_ al NPC.
 - El Dragón del Ender sufre una mutación masiva y es reemplazado por el jefe **RoyerBot**, el cual recibe los siguientes cambios:
-  - Tiene 1500 corazones (3000 puntos de vida).
+  - Tiene 1750 corazones (3500 puntos de vida).
   - Es vulnerable al encantamiento Perdición de los Artrópodos.
   - Al recibir ataques cuerpo a cuerpo, existe la probabilidad de reflejar el daño directamente al jugador (efecto de espinas).
-  - Si embiste al jugador con su cuerpo, puede lanzarlo por los aires de forma impredecible.
   - **Fase 1 (Proyectiles normales):** Al impactar, los proyectiles del dragón ahora pueden generar:
     - Nube persistente de daño morada estándar.
     - Un efecto de Náuseas sobre el jugador.
