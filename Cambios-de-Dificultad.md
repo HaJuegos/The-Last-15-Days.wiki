@@ -591,10 +591,10 @@ Página principal que explica los cambios añadidos por el add-on de forma indiv
   - Toda la armadura es totalmente irrompible e inmune al fuego y a la lava.
   - **¡Atención!** Ninguna pieza de este conjunto es inmune a las explosiones.
 - Para obtener piezas de la Armadura Cautelosa, debes derrotar a las siguientes criaturas (probabilidades por pieza):
-  - Llama: 10% de probabilidad base (aumenta con el encantamiento de Botín/Looting).
-  - Enderman: 5% de probabilidad base (aumenta con el encantamiento de Botín/Looting).
-  - Piglin Brute: 35% de probabilidad base (no se ve afectada por el encantamiento de Botín/Looting).
-  - Ravager: 35% de probabilidad base (aumenta con el encantamiento de Botín/Looting).
+  - Llama: 40% de probabilidad base (aumenta con el encantamiento de Botín/Looting).
+  - Enderman: 10% de probabilidad base (aumenta con el encantamiento de Botín/Looting).
+  - Piglin Brute: 30% de probabilidad base (no se ve afectada por el encantamiento de Botín/Looting).
+  - Ravager: 50% de probabilidad base (aumenta con el encantamiento de Botín/Looting).
 - Se añaden nuevos discos de música:
   - **Silla Remix:** Se obtiene al derrotar a Skuartus con un 15% de probabilidad (probabilidad afectada por Botín/Looting).
   - **Música de Fiesta:** Se obtiene al derrotar a un Armorer Piglin con un 15% de probabilidad (probabilidad afectada por Botín/Looting).
